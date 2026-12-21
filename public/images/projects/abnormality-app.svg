@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf9"/>
+      <stop offset="100%" stop-color="#f5f5f4"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1c1917" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- Top Industrial Bar -->
+  <rect x="0" y="0" width="1600" height="84" fill="#1c1917"/>
+  <rect x="44" y="22" width="40" height="40" rx="10" fill="#f59e0b"/>
+  <text x="56" y="50" font-family="system-ui, sans-serif" font-size="22" font-weight="900" fill="#1c1917">!</text>
+  <text x="100" y="45" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#ffffff">ABNORMALITY MANAGEMENT</text>
+  <text x="100" y="65" font-family="ui-monospace, monospace" font-size="11" fill="#a8a29e" letter-spacing="1.5">.NET 8 C# • SQL SERVER • MANUFACTURING LINE WORKFLOW</text>
+
+  <rect x="1320" y="22" width="236" height="40" rx="20" fill="#f59e0b"/>
+  <text x="1352" y="47" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#1c1917">+ REPORT ABNORMALITY</text>
+
+  <!-- KPI Row -->
+  <g filter="url(#cardShadow)">
+    <rect x="44" y="114" width="364" height="130" rx="18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="72" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">OPEN INCIDENTS (LINE A–D)</text>
+    <text x="72" y="198" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#dc2626">7</text>
+    <text x="122" y="194" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#78716c">2 Critical • 5 Pending Verification</text>
+
+    <rect x="428" y="114" width="364" height="130" rx="18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="456" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">RESOLVED THIS MONTH</text>
+    <text x="456" y="198" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#15803d">124</text>
+    <text x="546" y="194" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#15803d">96.8% SLA Met</text>
+
+    <rect x="812" y="114" width="364" height="130" rx="18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="840" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">MEAN TIME TO RESOLVE</text>
+    <text x="840" y="198" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#1c1917">28m</text>
+    <text x="936" y="194" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#b45309">↓ -18% Downtime</text>
+
+    <rect x="1196" y="114" width="360" height="130" rx="18" fill="#1c1917"/>
+    <text x="1224" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#fbbf24">APPROVAL WORKFLOW</text>
+    <text x="1224" y="192" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">3-Tier Escalation</text>
+    <text x="1224" y="220" font-family="ui-monospace, monospace" font-size="11" fill="#a8a29e">Operator → Supervisor → Plant Mgr</text>
+  </g>
+
+  <!-- Left Panel: Multi-Role Approval Queue -->
+  <g filter="url(#cardShadow)">
+    <rect x="44" y="274" width="1000" height="682" rx="22" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="76" y="320" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#1c1917">Production Line Abnormality Log</text>
+    <text x="76" y="344" font-family="system-ui, sans-serif" font-size="13" fill="#78716c">Real-time SQL Server reporting with audit trail &amp; multi-role sign-off</text>
+
+    <rect x="76" y="370" width="936" height="42" rx="10" fill="#f5f5f4"/>
+    <text x="96" y="396" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">TICKET ID</text>
+    <text x="230" y="396" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">LINE &amp; ISSUE</text>
+    <text x="610" y="396" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">APPROVAL STAGE</text>
+    <text x="850" y="396" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">SEVERITY</text>
+
+    <!-- Row 1 -->
+    <line x1="76" y1="490" x2="1012" y2="490" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="96" y="458" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#1c1917">ABN-2041</text>
+    <text x="230" y="450" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Line A — Conveyor Sensor Drift</text>
+    <text x="230" y="470" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">Reported by Operator #14 • 10:24 WIB</text>
+    <text x="610" y="458" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#b45309">Pending Plant Manager</text>
+    <rect x="850" y="440" width="104" height="28" rx="14" fill="#fee2e2"/>
+    <text x="872" y="458" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#dc2626">CRITICAL</text>
+
+    <!-- Row 2 -->
+    <line x1="76" y1="576" x2="1012" y2="576" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="96" y="544" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#1c1917">ABN-2040</text>
+    <text x="230" y="536" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Line C — Hydraulic Pressure Drop</text>
+    <text x="230" y="556" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">Reported by Operator #08 • 09:45 WIB</text>
+    <text x="610" y="544" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">Supervisor Verification</text>
+    <rect x="850" y="526" width="104" height="28" rx="14" fill="#fef3c7"/>
+    <text x="884" y="544" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#b45309">HIGH</text>
+
+    <!-- Row 3 -->
+    <line x1="76" y1="662" x2="1012" y2="662" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="96" y="630" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#1c1917">ABN-2039</text>
+    <text x="230" y="622" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Line B — Packaging Seal Alignment</text>
+    <text x="230" y="642" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">Reported by Operator #22 • 08:12 WIB</text>
+    <text x="610" y="630" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#15803d">✓ Closed &amp; Verified</text>
+    <rect x="850" y="612" width="104" height="28" rx="14" fill="#dcfce7"/>
+    <text x="869" y="630" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#15803d">RESOLVED</text>
+
+    <!-- Row 4 -->
+    <line x1="76" y1="748" x2="1012" y2="748" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="96" y="716" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#1c1917">ABN-2038</text>
+    <text x="230" y="708" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Line D — Thermal Sensor Calibration</text>
+    <text x="230" y="728" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">Reported by Operator #03 • Yesterday</text>
+    <text x="610" y="716" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#15803d">✓ Closed &amp; Verified</text>
+    <rect x="850" y="698" width="104" height="28" rx="14" fill="#dcfce7"/>
+    <text x="869" y="716" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#15803d">RESOLVED</text>
+
+    <!-- Row 5 -->
+    <text x="96" y="802" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#1c1917">ABN-2037</text>
+    <text x="230" y="794" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Line A — CNC Spindle Vibration Alert</text>
+    <text x="230" y="814" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">Reported by Operator #19 • Yesterday</text>
+    <text x="610" y="802" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#15803d">✓ Closed &amp; Verified</text>
+    <rect x="850" y="784" width="104" height="28" rx="14" fill="#dcfce7"/>
+    <text x="869" y="802" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#15803d">RESOLVED</text>
+  </g>
+
+  <!-- Right Panel: Escalation Workflow -->
+  <g filter="url(#cardShadow)">
+    <rect x="1072" y="274" width="484" height="682" rx="22" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="1104" y="320" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#1c1917">Escalation Timeline</text>
+    <text x="1104" y="344" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">TICKET #ABN-2041 • AUDIT TRAIL</text>
+
+    <rect x="1104" y="384" width="420" height="106" rx="16" fill="#dcfce7" fill-opacity="0.45" stroke="#86efac" stroke-width="1.5"/>
+    <text x="1126" y="416" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#15803d">STEP 1 • COMPLETED</text>
+    <text x="1126" y="444" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Line Operator Report</text>
+    <text x="1126" y="468" font-family="system-ui, sans-serif" font-size="12" fill="#57534e">Logged sensor drift + photo attachment</text>
+
+    <rect x="1104" y="514" width="420" height="106" rx="16" fill="#dcfce7" fill-opacity="0.45" stroke="#86efac" stroke-width="1.5"/>
+    <text x="1126" y="546" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#15803d">STEP 2 • APPROVED</text>
+    <text x="1126" y="574" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Shift Supervisor Triage</text>
+    <text x="1126" y="598" font-family="system-ui, sans-serif" font-size="12" fill="#57534e">Root cause confirmed, maintenance dispatched</text>
+
+    <rect x="1104" y="644" width="420" height="118" rx="16" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <text x="1126" y="676" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#b45309">STEP 3 • IN PROGRESS</text>
+    <text x="1126" y="704" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Plant Manager Sign-Off</text>
+    <text x="1126" y="728" font-family="system-ui, sans-serif" font-size="12" fill="#78350f">Awaiting final corrective action verification</text>
+
+    <rect x="1104" y="840" width="420" height="64" rx="16" fill="#1c1917"/>
+    <text x="1166" y="878" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#fbbf24">✓ APPROVE &amp; CLOSE TICKET</text>
+  </g>
+</svg>

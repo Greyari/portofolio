@@ -132,12 +132,28 @@ export default function ProfileShowcase() {
             </h2>
 
             <p className="text-stone-600 text-base sm:text-lg leading-relaxed mb-4">
-              Halo, saya <strong className="text-stone-900">Grey Ari Daniel Simatupang</strong> — Full-Stack Developer &amp; System Architect berbasis di Batam. Saya fokus merancang sistem internal enterprise yang tangguh, website company profile berstandar publik (Tbk), hingga aplikasi mobile Flutter dan desktop .NET WPF.
+              Halo, saya <strong className="text-stone-900">Grey Ari Daniel Simatupang</strong> — Full-Stack Software Engineer lulusan D3 Teknik Informatika{" "}
+              <strong className="text-stone-900">Politeknik Negeri Batam (IPK 3.81 / 4.00)</strong>. Saat ini berkarya sebagai{" "}
+              <strong className="text-stone-900">Full-Stack Developer &amp; IT Operations di PT ASL Shipyard Indonesia</strong>, setelah sebelumnya magang sebagai Software Developer di{" "}
+              <strong className="text-stone-900">PT Kreatif Sistem Indonesia</strong>.
             </p>
 
-            <p className="text-stone-600 text-sm sm:text-base leading-relaxed mb-7">
-              Berpengalaman memimpin migrasi database skala besar (1,5 juta+ baris data), membangun mesin kalkulasi tarif maritim, arsitektur multi-bahasa (1.935+ key i18n), hingga pipeline CI/CD berbasis Docker, Azure, dan GitHub Actions.
+            <p className="text-stone-600 text-sm sm:text-base leading-relaxed mb-6">
+              Berpengalaman membangun 5+ sistem enterprise maritim (VMS, Crewing, HSE/SRP, Safety Training, Ship Agency), memimpin migrasi 1,5 juta+ baris data SQL Server → PostgreSQL, merilis 2 website company profile korporasi (termasuk emiten Tbk), serta menangani CI/CD Docker, Microsoft Azure, dan operasional IT lapangan.
             </p>
+
+            {/* Certifications & Education Credentials Strip */}
+            <div className="flex flex-wrap gap-2 mb-6">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-stone-300 text-stone-800 font-mono text-[11px] font-semibold">
+                🎓 Polibatam • GPA 3.81/4.00
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-300 text-amber-900 font-mono text-[11px] font-semibold">
+                🏅 CertNexus Fullstack (CFDA)
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-stone-300 text-stone-700 font-mono text-[11px] font-semibold">
+                🛡️ KnowBe4 Security Awareness
+              </span>
+            </div>
 
             {/* 3 Compact Editorial Metrics */}
             <div className="grid grid-cols-3 gap-3 sm:gap-4 mb-7">

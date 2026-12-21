@@ -140,8 +140,8 @@ const ecosystemTools = [
 ];
 
 const stats = [
-  { value: 14, suffix: "+", label: "Project Selesai", sub: "Enterprise, Tbk & Personal" },
-  { value: 5, suffix: "+", label: "Sistem Enterprise", sub: "Industri Maritim & Galangan" },
+  { value: 17, suffix: "+", label: "Project Selesai", sub: "Enterprise, Tbk & Personal" },
+  { value: 5, suffix: "+", label: "Sistem Enterprise", sub: "PT ASL Shipyard & Maritim" },
   { value: 990, suffix: "+", label: "GitHub Commits", sub: "12 Bulan Terakhir" },
   { value: 200, suffix: "+", label: "Automated Tests", sub: "PHPUnit, Flutter & Vitest" },
 ];

@@ -12,7 +12,13 @@ export interface ProjectData {
   highlights?: string[];
   tags: string[];
   period: string;
-  type: "Enterprise" | "Company Profile" | "Personal" | "Freelance" | "Akademik" | "Magang";
+  group?: string;
+  type:
+    | "PT ASL Shipyard"
+    | "PT Kreatif Sistem"
+    | "Personal"
+    | "Freelance"
+    | "Akademik";
   featured?: boolean;
   image?: string;
   link?: string;

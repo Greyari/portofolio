@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf9"/>
+      <stop offset="100%" stop-color="#f5f5f4"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1c1917" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="280" height="1000" fill="#1c1917"/>
+  <rect x="28" y="34" width="42" height="42" rx="12" fill="#f59e0b"/>
+  <text x="41" y="61" font-family="system-ui, sans-serif" font-size="20" font-weight="900" fill="#1c1917">★</text>
+  <text x="84" y="54" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#ffffff">LOYALTY</text>
+  <text x="84" y="72" font-family="ui-monospace, monospace" font-size="11" fill="#a8a29e" letter-spacing="1.5">TIER ENGINE</text>
+
+  <rect x="20" y="120" width="240" height="44" rx="12" fill="#f59e0b" fill-opacity="0.18"/>
+  <text x="44" y="148" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">Tier &amp; Retention Hub</text>
+  <text x="44" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#a8a29e">Transaction Rules</text>
+  <text x="44" y="248" font-family="system-ui, sans-serif" font-size="14" fill="#a8a29e">Customer Points</text>
+  <text x="44" y="296" font-family="system-ui, sans-serif" font-size="14" fill="#a8a29e">Queue Workers</text>
+  <text x="44" y="344" font-family="system-ui, sans-serif" font-size="14" fill="#a8a29e">Reward Vouchers</text>
+
+  <!-- Header -->
+  <rect x="280" y="0" width="1320" height="84" fill="#ffffff" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="324" y="42" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#1c1917">Customer Loyalty &amp; Tier Ranking Engine</text>
+  <text x="324" y="64" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">Laravel Backend • Automated Tier Upgrades • Queue Workers • MySQL</text>
+
+  <!-- Tier Cards Row -->
+  <g filter="url(#cardShadow)">
+    <rect x="324" y="114" width="294" height="148" rx="20" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="348" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">BRONZE TIER</text>
+    <text x="348" y="198" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#1c1917">4,820</text>
+    <text x="348" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#78716c">1.0x Point Multiplier • Entry</text>
+
+    <rect x="638" y="114" width="294" height="148" rx="20" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="662" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">SILVER TIER</text>
+    <text x="662" y="198" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#1c1917">2,140</text>
+    <text x="662" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#78716c">1.5x Point Multiplier • ≥ Rp 5M</text>
+
+    <rect x="952" y="114" width="294" height="148" rx="20" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <text x="976" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#b45309">GOLD TIER</text>
+    <text x="976" y="198" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#1c1917">985</text>
+    <text x="976" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#92400e" font-weight="600">2.0x Point Multiplier • ≥ Rp 15M</text>
+
+    <rect x="1266" y="114" width="294" height="148" rx="20" fill="#1c1917"/>
+    <text x="1290" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#fbbf24">PLATINUM VIP</text>
+    <text x="1290" y="198" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#ffffff">312</text>
+    <text x="1290" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#fbbf24">3.0x Multiplier • Priority Perks</text>
+  </g>
+
+  <!-- Main Table: Automated Tier Ranking Queue -->
+  <g filter="url(#cardShadow)">
+    <rect x="324" y="294" width="1236" height="660" rx="22" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="356" y="340" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#1c1917">Automated Customer Tier Progression Log</text>
+    <text x="356" y="364" font-family="system-ui, sans-serif" font-size="13" fill="#78716c">Real-time transaction scoring processed asynchronously via Laravel Queue Workers</text>
+
+    <rect x="356" y="392" width="1172" height="44" rx="10" fill="#f5f5f4"/>
+    <text x="378" y="420" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#57534e">CUSTOMER</text>
+    <text x="640" y="420" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#57534e">LIFETIME SPEND</text>
+    <text x="860" y="420" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#57534e">POINTS EARNED</text>
+    <text x="1080" y="420" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#57534e">TIER RANK</text>
+    <text x="1310" y="420" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#57534e">RETENTION</text>
+
+    <!-- Rows -->
+    <line x1="356" y1="516" x2="1528" y2="516" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="378" y="484" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">PT Maritim Jaya Makmur</text>
+    <text x="640" y="484" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1c1917">Rp 48.200.000</text>
+    <text x="860" y="484" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#d97706">144,600 pts</text>
+    <rect x="1080" y="464" width="120" height="30" rx="15" fill="#1c1917"/>
+    <text x="1104" y="484" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fbbf24">PLATINUM</text>
+    <text x="1310" y="484" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#15803d">↑ +32% Repeat</text>
+
+    <line x1="356" y1="596" x2="1528" y2="596" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="378" y="564" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">CV Karya Teknik Batam</text>
+    <text x="640" y="564" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1c1917">Rp 21.750.000</text>
+    <text x="860" y="564" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#d97706">43,500 pts</text>
+    <rect x="1080" y="544" width="120" height="30" rx="15" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+    <text x="1120" y="564" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#b45309">GOLD</text>
+    <text x="1310" y="564" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#15803d">↑ +24% Repeat</text>
+
+    <line x1="356" y1="676" x2="1528" y2="676" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="378" y="644" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Andi Kurniawan</text>
+    <text x="640" y="644" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1c1917">Rp 16.400.000</text>
+    <text x="860" y="644" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#d97706">32,800 pts</text>
+    <rect x="1080" y="624" width="120" height="30" rx="15" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+    <text x="1120" y="644" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#b45309">GOLD</text>
+    <text x="1310" y="644" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#15803d">↑ Upgraded!</text>
+
+    <line x1="356" y1="756" x2="1528" y2="756" stroke="#f5f5f4" stroke-width="1.5"/>
+    <text x="378" y="724" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Siti Rahmawati</text>
+    <text x="640" y="724" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1c1917">Rp 8.950.000</text>
+    <text x="860" y="724" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#d97706">13,425 pts</text>
+    <rect x="1080" y="704" width="120" height="30" rx="15" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+    <text x="1114" y="724" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">SILVER</text>
+    <text x="1310" y="724" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#57534e">Active Member</text>
+
+    <text x="378" y="804" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Kevin Pratama</text>
+    <text x="640" y="804" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1c1917">Rp 6.120.000</text>
+    <text x="860" y="804" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#d97706">9,180 pts</text>
+    <rect x="1080" y="784" width="120" height="30" rx="15" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+    <text x="1114" y="804" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">SILVER</text>
+    <text x="1310" y="804" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#15803d">↑ +18% Repeat</text>
+
+    <!-- Bottom Worker Status -->
+    <rect x="356" y="874" width="1172" height="52" rx="12" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+    <circle cx="384" cy="900" r="6" fill="#10b981"/>
+    <text x="400" y="905" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#1c1917">QUEUE WORKER HEALTHY • 0 FAILED JOBS • AUTO-RANKING CRON ACTIVE</text>
+  </g>
+</svg>
