@@ -617,6 +617,16 @@ export default function Projects() {
   const visibleProjects =
     showAll || filter !== "Semua" ? filteredByCategory : filteredByCategory.slice(0, 6);
 
+  // Refresh GSAP ScrollTrigger & Lenis whenever project grid height changes
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      ScrollTrigger.refresh();
+      const lenis = (window as unknown as { __lenis?: { resize?: () => void } }).__lenis;
+      lenis?.resize?.();
+    }, 80);
+    return () => clearTimeout(timer);
+  }, [showAll, filter]);
+
   useEffect(() => {
     const ctx = gsap.context(() => {
       if (headingRef.current) {
@@ -664,8 +674,14 @@ export default function Projects() {
             const active = filter === cat.id;
             return (
               <button
+                type="button"
                 key={cat.id}
-                onClick={() => setFilter(cat.id)}
+                onClick={() => {
+                  setFilter(cat.id);
+                  if (cat.id === "Semua") {
+                    setShowAll(true);
+                  }
+                }}
                 className={`inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-mono uppercase tracking-wider transition-all duration-200 cursor-pointer ${
                   active
                     ? "bg-stone-900 text-amber-400 font-bold shadow-xs"
@@ -726,6 +742,7 @@ export default function Projects() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             {filter === "Semua" && (
               <button
+                type="button"
                 onClick={() => setShowAll((prev) => !prev)}
                 className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition-all shadow-md group cursor-pointer"
               >
