@@ -20,19 +20,19 @@ const projects: ExtendedProjectData[] = [
     id: "01",
     title: "VMS Core — Visitor Management",
     roleBadge: "Live in Production",
-    desc: "Sistem kontrol akses tamu & kru kapal multi-yard (Live in Production). Migrasi 1,5 juta+ baris data SQL Server → PostgreSQL, 1.935 key i18n EN/ID, cetak visitor pass continuous form, dan CI/CD per yard.",
+    desc: "Active multi-yard visitor & vessel crew access control system (Live in Production). Led 1.5M+ row SQL Server → PostgreSQL migration, 1,935 EN/ID i18n keys, continuous-form visitor pass printing, and multi-yard CI/CD.",
     detailedDesc:
-      "Sistem Visitor Management System (VMS Core) berskala enterprise di PT ASL Shipyard Indonesia (ASL Marine Batam). Mencakup check-in/out tamu dan kru kapal, cetak visitor pass continuous form, audit trail shift, streaming export PDF/Excel, serta pipeline CI/CD GitHub Actions self-hosted runner per yard.",
+      "Enterprise Visitor Management System (VMS Core) engineered and deployed for PT ASL Shipyard Indonesia (ASL Marine Batam). Handles gate check-in/out for visitors and vessel crews, continuous-form visitor pass printing, shift audit trails, streaming PDF/Excel exports, and multi-yard CI/CD via GitHub Actions self-hosted runners.",
     highlights: [
-      "Migrasi 1,5 juta+ baris data legacy (SQL Server → PostgreSQL): ~1,21 juta riwayat, ~147 ribu visitor, ~110 ribu kunjungan, ~18 ribu data kru",
-      "Bilingual EN/ID menyeluruh dengan 1.935 key i18n & otomatis dicek di CI (npm run i18n:check)",
-      "Export PDF & Excel streaming, perbaikan limitasi 1.474 lokasi, dan reklasifikasi kapal otomatis",
-      "CI/CD GitHub Actions on-prem per yard & perencanaan containerization Docker",
+      "Led 1.5M+ row legacy migration (SQL Server → PostgreSQL): ~1.21M historical records, ~147K visitors, ~110K visit logs, and ~18K crew placements",
+      "Full bilingual support (EN/ID) with 1,935 i18n keys and automated CI checks (npm run i18n:check)",
+      "Streaming PDF & Excel reporting, resolved 1,474-location truncation bug, and automated vessel reclassification",
+      "Multi-yard on-premises GitHub Actions CI/CD & Docker containerization architecture",
     ],
     challenge:
-      "Migrasi 1,5 juta+ baris data legacy dengan relasi kompleks, unique constraint kru/kapal, serta kebutuhan zero-downtime multi-yard.",
+      "Migrating 1.5M+ legacy rows with complex relational constraints, crew/vessel unique keys, and zero-downtime multi-yard deployment requirements.",
     solution:
-      "Script migrasi bertahap dengan validasi integritas & auto check-out, React 19 + TanStack Query + shadcn/Radix di frontend, serta Laravel 13 + PostgreSQL di backend.",
+      "Phased migration scripts with strict integrity validation & auto check-out handling, React 19 + TanStack Query + shadcn/Radix frontend, and Laravel 13 + PostgreSQL backend.",
     tags: ["React 19", "TypeScript", "Laravel 13", "PostgreSQL", "Docker", "GitHub Actions"],
     period: "Jun 2026 — Present",
     type: "PT ASL Shipyard",
@@ -43,21 +43,21 @@ const projects: ExtendedProjectData[] = [
   },
   {
     id: "02",
-    title: "Crewing System — Manajemen Kru",
+    title: "Crewing System — Crew Management",
     roleBadge: "Enterprise Internal",
-    desc: "Sistem manajemen kru kapal, penugasan armada, kehadiran, dan payroll berbasis Laravel 13 + React 19 dengan RBAC (Admin, Finance, Director), masking PII (NIK/NPWP/BPJS), Azure Blob, dan 166 test lulus.",
+    desc: "Maritime crew management, fleet assignments, attendance, and payroll platform built with Laravel 13 + React 19 featuring RBAC (Admin, Finance, Director), PII masking (NIK/NPWP/BPJS), Azure Blob, and 166 passing tests.",
     detailedDesc:
-      "Platform enterprise manajemen kru kapal di PT ASL Shipyard Indonesia dengan kontrol akses berbasis peran (Admin, Finance, Direktur), modul payroll & absensi, masking data sensitif, serta export CSV penugasan terfilter.",
+      "Enterprise maritime crewing platform at PT ASL Shipyard Indonesia featuring role-based access control (Admin, Finance, Director), payroll & attendance workflows, sensitive personal data masking, and filtered assignment CSV exports.",
     highlights: [
-      "166 automated test lulus dengan migrasi test CI GitHub Actions ke SQLite in-memory",
-      "RBAC bertingkat (Admin, Finance, Director) & masking data pribadi (NIK, NPWP, BPJS)",
-      "Proteksi hapus kapal aktif, reaktivasi kru, dan export CSV penugasan dinamis",
-      "Deploy Docker (nginx + supervisord) dengan dokumen tersimpan di Azure Blob Storage",
+      "Maintained 166 passing automated tests with GitHub Actions CI migrated to SQLite in-memory",
+      "Multi-tier RBAC (Admin, Finance, Director) & PII masking (NIK, NPWP, BPJS)",
+      "Safe vessel deletion guard (blocked while active), crew reactivation, and filtered CSV exports",
+      "Docker deployment (nginx + supervisord) with document storage on Azure Blob Storage",
     ],
     challenge:
-      "Menjaga integritas data penugasan kru pada kapal aktif sekaligus melindungi data sensitif karyawan sesuai standar keamanan.",
+      "Safeguarding active vessel crew assignment integrity while strictly masking sensitive employee personal data.",
     solution:
-      "Laravel Passport OAuth2, validasi Zod + React Hook Form, policy RBAC ketat, dan seeder demo komprehensif.",
+      "Laravel Passport OAuth2, Zod + React Hook Form validation, granular RBAC policies, and comprehensive demo seeders.",
     tags: ["Laravel 13", "React 19", "Passport", "Azure Blob", "Docker", "i18next"],
     period: "Jun 2026 — Present",
     type: "PT ASL Shipyard",
@@ -70,20 +70,20 @@ const projects: ExtendedProjectData[] = [
     id: "03",
     title: "Agency — Ship Tariff & Invoicing",
     roleBadge: "Enterprise Internal",
-    desc: "Mesin kalkulasi tarif keagenan kapal otomatis berbasis Gross Tonnage (Port dues, Pilotage, Light dues, VTS, Escort Tug), quotation, dashboard multi-kurs (USD/MYR/SGD), dan deploy Docker di Azure App Service.",
+    desc: "Automated ship agency tariff calculation engine based on Gross Tonnage (Port dues, Pilotage, Light dues, VTS, Escort Tug), quotations, multi-currency dashboard (USD/MYR/SGD), and Docker on Azure App Service.",
     detailedDesc:
-      "Sistem operasional keagenan kapal yang mengotomatisasi perhitungan tarif pelabuhan berdasarkan Gross Tonnage (tug + barge) dengan rumus blok GT, tiered, per jam, dan custom, lengkap dengan eliminasi query N+1.",
+      "Ship agency operations platform automating port tariff calculations by vessel Gross Tonnage (including tug + barge combinations) using tiered, block GT, hourly, and custom formulas, with N+1 query elimination and Azure container deployment.",
     highlights: [
-      "Mesin tarif otomatis berbasis Gross Tonnage (Port dues, Pilotage, Light dues, VTS, Escort Tug)",
-      "Dashboard operasional baru memantau kunjungan kapal, invoice terbit, dan kurs USD/MYR/SGD",
-      "Optimasi kode: eliminasi query N+1, pembersihan dead code, dan debug container Azure App Service",
+      "Automated Gross Tonnage tariff engine for Port dues, Pilotage, Light dues, VTS, and Escort Tug",
+      "Operational dashboard tracking vessel calls, issued invoices, and USD/MYR/SGD exchange rates",
+      "Performance optimization: eliminated N+1 queries, dead code cleanup, and debugged Azure App Service Docker deployment",
     ],
     challenge:
-      "Menangani variasi rumus tarif pelabuhan yang kompleks serta mengatasi crash-loop container saat deployment Azure App Service.",
+      "Supporting diverse maritime tariff formulas (block GT, tiered, hourly) while resolving container crash-loops on Azure App Service.",
     solution:
-      "Modular tariff rule engine di Laravel 13, eager-loading untuk menghilangkan N+1 query, dan perbaikan entrypoint Docker.",
+      "Modular tariff rule engine in Laravel 13, eager-loading to eliminate N+1 queries, and hardened Docker entrypoint scripts.",
     tags: ["Laravel 13", "React 19", "React Flow", "Docker", "Azure App Service", "DomPDF"],
-    period: "Okt — Des 2026",
+    period: "Oct — Dec 2026",
     type: "PT ASL Shipyard",
     featured: true,
     image: "/images/projects/agency-tariff.jpg",
@@ -94,16 +94,16 @@ const projects: ExtendedProjectData[] = [
     id: "04",
     title: "PT Capitol Nusantara Indonesia Tbk",
     roleBadge: "Company Profile • Tbk",
-    desc: "Website company profile emiten maritim terbuka (IDX: CANI) live di cani.cemaraintan.id — multi-bahasa EN/ID, katalog armada & PDF spesifikasi, Media Center, dan laporan investor Tbk.",
+    desc: "Public maritime company profile (IDX: CANI) live at cani.cemaraintan.id — bespoke editorial design, bilingual EN/ID, fleet catalog with PDF specs, Media Center, and investor relations reports.",
     detailedDesc:
-      "Redesign dan pengembangan penuh website korporasi perusahaan pelayaran terbuka (Tbk) dengan tampilan editorial non-template, Media Center, katalog armada lengkap spesifikasi PDF, Dewan Direksi/Komisaris, dan laporan keuangan.",
+      "Ground-up redesign and production build of a publicly listed (Tbk) maritime shipping company's corporate website. Includes bilingual EN/ID support, Media Center (press releases & news), fleet catalog with technical PDF specs, Board profiles, and financial reports.",
     highlights: [
-      "Live di produksi (cani.cemaraintan.id) pada Microsoft Azure Static Web Apps",
-      "Bilingual EN/ID, Media Center, katalog armada & portal hubungan investor Tbk",
-      "Optimasi gambar WebP responsif, UX mobile iPhone, SEO sitemap, dan 0 error oxlint",
+      "Live in production (cani.cemaraintan.id) hosted on Microsoft Azure Static Web Apps",
+      "Full bilingual EN/ID experience, Media Center, fleet showcase & Tbk investor relations portal",
+      "Responsive WebP image optimization, iPhone mobile navbar polish, SEO sitemap, and 0 oxlint errors",
     ],
     tags: ["React 19", "Vite", "Tailwind v4", "Framer Motion", "Lenis", "Azure SWA"],
-    period: "Okt — Des 2026",
+    period: "Oct — Dec 2026",
     type: "PT ASL Shipyard",
     featured: true,
     image: "/images/projects/compro-cani.jpg",
@@ -115,16 +115,16 @@ const projects: ExtendedProjectData[] = [
     id: "05",
     title: "PT Sukses Shipyard Indonesia",
     roleBadge: "Company Profile • 20 Pages",
-    desc: "Transformasi company profile PDF menjadi website 20 halaman bilingual (EN/ID) berbasis Astro 5, GSAP, Three.js, 28 unit test Vitest/Playwright/Lighthouse CI, dan auto-deploy Azure SWA.",
+    desc: "Transformed a static PDF company profile into a 20-page bilingual (EN/ID) corporate website using Astro 5, GSAP, Three.js, 28 Vitest unit tests, Playwright & Lighthouse CI on Azure SWA.",
     detailedDesc:
-      "Website korporasi multi-halaman (20 halaman) dalam 2 bahasa untuk perusahaan galangan kapal dan beton pracetak (precast & ready-mix), menampilkan fasilitas galangan dan 35 portofolio proyek.",
+      "Multi-page bilingual corporate web platform (20 pages) for a shipyard and precast concrete company, showcasing precast products, ready-mix, shipyard facilities, and 35 completed projects with automated QA.",
     highlights: [
-      "20 halaman bilingual: produk precast, ready-mix, galangan kapal, fasilitas, & 35 proyek",
-      "Pipeline CI/CD: astro check 0 error, 28 unit test Vitest, Playwright & Lighthouse CI",
-      "Interaksi visual sinematik dengan GSAP, Three.js, dan Lenis smooth scroll",
+      "20 bilingual pages covering precast, ready-mix, shipyard facilities, and a 35-project portfolio",
+      "Automated CI/CD pipeline: 0 astro check errors, 28 Vitest unit tests, Playwright & Lighthouse CI",
+      "Cinematic scroll choreography with GSAP, Three.js, and Lenis smooth scrolling",
     ],
     tags: ["Astro 5", "Tailwind CSS", "GSAP", "Three.js", "Vitest", "Azure SWA"],
-    period: "Okt — Des 2026",
+    period: "Oct — Dec 2026",
     type: "PT ASL Shipyard",
     featured: true,
     image: "/images/projects/compro-ssi.jpg",
@@ -135,13 +135,13 @@ const projects: ExtendedProjectData[] = [
     id: "06",
     title: "HSE Report / SRP Platform",
     roleBadge: "Enterprise Internal",
-    desc: "Platform pelaporan keselamatan kerja (anonim & terdaftar) dengan validasi bukti foto lewat metadata EXIF (GPS & waktu), watermark otomatis via queue, dan dashboard investigasi manajemen.",
+    desc: "Safety Reporting Platform supporting anonymous & registered hazard reports with automated EXIF metadata validation (GPS & timestamp), queued image watermarking, and management triage dashboards.",
     detailedDesc:
-      "Safety Reporting Platform (SRP) untuk pelaporan bahaya anonim/terdaftar dengan verifikasi keaslian foto berbasis metadata EXIF GPS & timestamp, watermarking via queue worker, serta logo SRP & favicon adaptif.",
+      "Enterprise Safety Reporting Platform (SRP) built to strengthen workplace safety culture. Validates field evidence authenticity through photo EXIF GPS & timestamp extraction, applies automatic watermarks via background queues, and provides Recharts safety analytics.",
     highlights: [
-      "Validasi bukti foto otomatis membaca metadata EXIF (GPS & waktu pengambilan) via exifr",
-      "Pemrosesan watermark otomatis secara asynchronous menggunakan Laravel Queue & Intervention Image",
-      "Dashboard analitik Recharts, export DomPDF, serta penyimpanan Azure Blob",
+      "Automated photo evidence validation reading EXIF metadata (GPS coordinates & capture time) via exifr",
+      "Asynchronous image watermarking powered by Laravel Queue Workers & Intervention Image",
+      "Recharts safety analytics dashboard, DomPDF reports, Azure Blob storage, and custom SRP branding",
     ],
     tags: ["Laravel 13", "React 19", "EXIF GPS", "Recharts", "Azure Blob", "DomPDF"],
     period: "Sep — Nov 2026",
@@ -155,16 +155,16 @@ const projects: ExtendedProjectData[] = [
     id: "07",
     title: "Safety Training & Golden Template",
     roleBadge: "Enterprise Standard",
-    desc: "Audit & standardisasi sistem pelatihan K3 menggunakan starter kit internal Golden Template (Laravel + React), tabel kartu responsif mobile-first, verifikasi QR Code, Altcha, dan 0 kerentanan audit.",
+    desc: "Audited and standardized K3 safety training portal using a reusable Laravel + React internal starter kit ('Golden Template'), mobile-first card tables, QR Code verification, Altcha, and 0 vulnerabilities.",
     detailedDesc:
-      "Portal manajemen pelatihan keselamatan kerja (K3) yang distandardisasi menggunakan reusable Golden Template internal, dilengkapi verifikasi sertifikat QR Code, proteksi anti-bot Altcha, dan desain perisai K3 custom.",
+      "Workplace safety training & certification portal audited and standardized against an internal reusable Golden Template architecture, featuring QR Code certificate verification, Altcha bot protection, and responsive mobile card layouts.",
     highlights: [
-      "Standardisasi arsitektur & UI berdasarkan reusable starter kit internal (Golden Template)",
-      "Verifikasi sertifikasi QR Code, proteksi Altcha, dan tabel kartu responsif di mobile",
-      "Composer audit 0 kerentanan & dokumentasi lengkap kedua repositori",
+      "Full UI & architectural standardization using an internal Laravel + React starter kit (Golden Template)",
+      "QR Code certification verification, Altcha anti-bot protection, and mobile-first responsive tables",
+      "Zero-vulnerability composer audit and comprehensive documentation across both repos",
     ],
     tags: ["Laravel 13", "React 19", "Passport", "QR Code", "Altcha", "shadcn/ui"],
-    period: "Okt — Des 2026",
+    period: "Oct — Dec 2026",
     type: "PT ASL Shipyard",
     image: "/images/projects/safety-training.jpg",
     brushColor: "#d97706",
@@ -176,13 +176,13 @@ const projects: ExtendedProjectData[] = [
     id: "08",
     title: "HR Information System (HRIS)",
     roleBadge: "Internship • Backend",
-    desc: "Backend HRIS cross-platform (Mobile Flutter & Web Laravel) menangani data karyawan, absensi lapangan, dan penggajian otomatis. Di-deploy pada server internal Linux/Lubuntu.",
+    desc: "Cross-platform mobile & web HRIS backend (Laravel + Flutter) covering employee records, field attendance, and automated payroll, deployed on internal Linux/Lubuntu servers.",
     detailedDesc:
-      "Solusi HRIS enterprise di PT Kreatif Sistem Indonesia yang menghubungkan aplikasi mobile Flutter untuk presensi pegawai dengan portal admin Laravel untuk payroll di server intranet Linux/Lubuntu.",
+      "Enterprise HRIS solution developed during my internship at PT Kreatif Sistem Indonesia, connecting a Flutter mobile attendance app with a Laravel web admin portal for payroll and HR administration on an internal Linux/Lubuntu server.",
     highlights: [
-      "RESTful API stateless dengan token authentication untuk sinkronisasi absensi mobile Flutter",
-      "Otomatisasi kalkulasi payroll, rekap kehadiran, dan manajemen data karyawan",
-      "Deploy & administrasi mandiri pada server internal Linux / Lubuntu",
+      "Stateless RESTful API with token authentication syncing real-time Flutter mobile attendance",
+      "Automated payroll calculation, shift attendance recaps, and employee lifecycle management",
+      "Self-managed deployment and administration on internal Linux / Lubuntu servers",
     ],
     tags: ["Laravel", "Flutter", "MySQL", "Linux / Lubuntu", "REST API"],
     period: "Aug 2025 — Mar 2026",
@@ -195,13 +195,13 @@ const projects: ExtendedProjectData[] = [
     id: "09",
     title: "Corporate Website & Groq AI",
     roleBadge: "Internship • Full-Stack",
-    desc: "Website korporasi berbasis Next.js dengan integrasi chatbot Groq AI berlatensi ultra-rendah untuk otomatisasi customer support 24/7, di-deploy pada Vercel.",
+    desc: "Modern corporate web platform built with Next.js and an ultra-low-latency Groq AI chatbot for automated 24/7 customer support, deployed on Vercel.",
     detailedDesc:
-      "Pengembangan backend dan modul antarmuka website perusahaan menggunakan Next.js serta integrasi asisten AI berbasis Groq SDK dengan prompt grounding profil perusahaan untuk respons instan 24/7.",
+      "Built backend API routes and modern frontend UI modules with Next.js, integrating a streaming Groq AI assistant grounded on company services for instant 24/7 visitor support.",
     highlights: [
-      "Integrasi streaming API Groq AI dengan latensi ultra-rendah untuk layanan pelanggan otomatis",
-      "Arsitektur modern Next.js + TypeScript dengan performa tinggi & SEO optimal",
-      "Deploy otomatis dan caching edge network di Vercel",
+      "Ultra-low-latency streaming Groq AI integration for automated customer support",
+      "Modern Next.js + TypeScript architecture with strong SEO and responsive UX",
+      "Edge deployment and caching on Vercel",
     ],
     tags: ["Next.js", "TypeScript", "Groq AI", "Tailwind CSS", "Vercel"],
     period: "Aug 2025 — Mar 2026",
@@ -214,13 +214,13 @@ const projects: ExtendedProjectData[] = [
     id: "10",
     title: "Customer Loyalty System",
     roleBadge: "Internship • Backend",
-    desc: "Mesin loyalty backend Laravel dengan sistem peringkat tier otomatis berdasarkan riwayat transaksi pelanggan untuk meningkatkan retensi dan repeat order.",
+    desc: "Architected a Laravel backend loyalty engine with automated tier-based ranking from transaction history to boost customer retention and repeat orders.",
     detailedDesc:
-      "Arsitektur backend loyalty engine di PT Kreatif Sistem Indonesia yang memproses skor transaksi pelanggan secara otomatis melalui Laravel Queue Workers untuk menentukan upgrade tier (Bronze, Silver, Gold, Platinum).",
+      "Backend loyalty engine developed at PT Kreatif Sistem Indonesia that asynchronously scores customer transaction histories via Laravel Queue Workers to trigger automatic tier upgrades (Bronze, Silver, Gold, Platinum).",
     highlights: [
-      "Mesin kalkulasi poin & tier-based ranking otomatis berdasarkan riwayat transaksi",
-      "Pemrosesan asynchronous via Laravel Queue Workers agar transaksi kasir tetap cepat",
-      "Struktur database relasional terindeks untuk analitik retensi pelanggan",
+      "Automated point accumulation & tier-based ranking engine driven by transaction history",
+      "Asynchronous job processing via Laravel Queue Workers keeping checkout fast",
+      "Indexed relational schema designed for customer retention analytics",
     ],
     tags: ["Laravel", "PHP", "MySQL", "Queue Workers", "REST API"],
     period: "Aug 2025 — Mar 2026",
@@ -235,16 +235,16 @@ const projects: ExtendedProjectData[] = [
     id: "11",
     title: "Personal Finance Tracker",
     roleBadge: "Personal • Mobile App",
-    desc: "Aplikasi mobile Flutter + Firebase Firestore untuk keuangan bersama (pemasukan, pengeluaran, saving goal, investasi) dengan rumus arus kas presisi, 0 analyzer issue & 32/32 test lulus.",
+    desc: "Cross-platform shared finance mobile app built with Flutter and Firebase Firestore tracking income, expenses, saving goals, and investments — 0 analyzer issues & 32/32 passing unit tests.",
     detailedDesc:
-      "Aplikasi mobile lintas platform yang dirancang untuk pencatatan keuangan berdua secara real-time. Memisahkan arus kas pemasukan, pengeluaran, target tabungan (saving goal), dan investasi dengan transparansi sisa saldo.",
+      "Personal mobile app designed for couples to manage shared finances in real time, cleanly separating income, daily spending, saving goals, and investment allocations with transparent net balance calculations.",
     highlights: [
-      "Sinkronisasi real-time lintas perangkat menggunakan Firebase Firestore",
-      "Logika arus kas bersih: sisa saldo = pemasukan − belanja − tabungan − investasi",
-      "flutter analyze 0 issue dan 32/32 automated unit test lulus",
+      "Real-time multi-device synchronization powered by Firebase Firestore",
+      "Strict cashflow logic: remaining balance = income − expenses − savings − investments",
+      "0 flutter analyze issues and 32/32 passing automated unit tests",
     ],
     tags: ["Flutter", "Dart", "Firebase", "Firestore", "Unit Testing"],
-    period: "Nov — Des 2026",
+    period: "Nov — Dec 2026",
     type: "Personal",
     image: "/images/projects/finance-tracker.jpg",
     brushColor: "#d97706",
@@ -254,16 +254,16 @@ const projects: ExtendedProjectData[] = [
     id: "12",
     title: "ChurchStage — Lyrics Presenter",
     roleBadge: "Personal • Desktop App",
-    desc: "Software desktop presentasi panggung & lirik gereja berbasis C# .NET 8 WPF + LibVLCSharp + SQLite dengan video background, animasi teks, dan luma-key otomatis sebagai alternatif gratis ProPresenter.",
+    desc: "Free native Windows stage-lyric presentation desktop app in C# .NET 8 WPF (MVVM), LibVLCSharp, and SQLite with motion video backgrounds, text animations, and automatic luma-keying.",
     detailedDesc:
-      "Aplikasi desktop native Windows yang dibangun agar gereja dapat menyajikan lirik lagu dan visual panggung profesional tanpa biaya langganan software berbayar, lengkap dengan pemutaran motion background LibVLCSharp dan luma-key otomatis.",
+      "Native desktop presentation software engineered as a free alternative to paid subscription tools like ProPresenter. Supports real-time motion video playback via LibVLCSharp, smooth lyric transitions, and automatic luma-keying for black-background lyric videos.",
     highlights: [
-      "C# .NET 8 WPF dengan arsitektur bersih MVVM (CommunityToolkit)",
-      "Pemutaran video background real-time LibVLCSharp & database lokal SQLite",
-      "Luma-key otomatis untuk overlay video lirik berlatar hitam ke layar proyektor",
+      "Built with C# .NET 8 WPF and clean MVVM architecture (CommunityToolkit)",
+      "Real-time motion background playback via LibVLCSharp & local SQLite song database",
+      "Automatic luma-keying for seamlessly overlaying black-background lyric videos on stage",
     ],
     tags: ["C#", ".NET 8 WPF", "MVVM", "LibVLCSharp", "SQLite"],
-    period: "Okt — Des 2026",
+    period: "Oct — Dec 2026",
     type: "Personal",
     image: "/images/projects/church-presenter.jpg",
     brushColor: "#292524",
@@ -275,13 +275,13 @@ const projects: ExtendedProjectData[] = [
     id: "13",
     title: "Abnormality Management App",
     roleBadge: "Freelance • Manufacturing",
-    desc: "Sistem pelaporan abnormalitas lini produksi manufaktur berbasis .NET C# dan SQL Server dengan alur verifikasi multi-role bertingkat dan dashboard real-time.",
+    desc: "Manufacturing production line abnormality reporting system built with .NET C# and SQL Server featuring multi-role verification workflows and real-time dashboards.",
     detailedDesc:
-      "Aplikasi industri manufaktur untuk memitigasi downtime pabrik dengan alur eskalasi insiden bertingkat mulai dari operator lapangan, supervisor shift, hingga plant manager dengan audit trail penuh.",
+      "Industrial manufacturing web application designed to reduce factory downtime through structured multi-role incident escalation from line operators to shift supervisors and plant managers.",
     highlights: [
-      "Multi-role verification workflow (Operator → Supervisor → Plant Manager)",
-      "Dashboard real-time & audit log terindeks pada Microsoft SQL Server",
-      "Arsitektur .NET / ASP.NET C# dengan repository pattern yang terstruktur",
+      "3-tier multi-role verification workflow (Operator → Supervisor → Plant Manager)",
+      "Real-time operational dashboards and full audit trails on Microsoft SQL Server",
+      "Domain-oriented .NET / ASP.NET C# architecture using repository pattern",
     ],
     tags: [".NET", "ASP.NET", "C#", "SQL Server", "Enterprise"],
     period: "2025",
@@ -294,13 +294,13 @@ const projects: ExtendedProjectData[] = [
     id: "14",
     title: "POS & PC Builder System",
     roleBadge: "Freelance • E-Commerce",
-    desc: "Platform POS & inventory full-stack dengan simulasi rakit PC, logika validasi kompatibilitas komponen otomatis (soket & TDP), serta integrasi Midtrans payment gateway.",
+    desc: "Full-stack POS and inventory platform featuring an interactive custom PC builder with automatic CPU socket & TDP compatibility validation and Midtrans payment gateway integration.",
     detailedDesc:
-      "Platform e-commerce dan point of sale khusus retail komputer dengan fitur verifikasi soket CPU, motherboard, dan batas daya TDP secara real-time saat pengguna merakit PC custom, terintegrasi pembayaran Midtrans.",
+      "Retail computer e-commerce and point-of-sale platform featuring real-time verification of CPU sockets, motherboard chipsets, and PSU TDP wattage during custom PC builds, integrated with Midtrans digital payments.",
     highlights: [
-      "Algoritma validasi kompatibilitas soket CPU, motherboard, dan TDP PSU real-time",
-      "Integrasi webhook & pembayaran digital Midtrans Payment Gateway",
-      "Deploy di Railway dengan penyimpanan media di Cloudinary",
+      "Real-time hardware compatibility engine validating CPU sockets, form factors, and TDP limits",
+      "Secure Midtrans payment gateway & webhook integration",
+      "Deployed on Railway with Cloudinary media asset storage",
     ],
     tags: ["Laravel", "MySQL", "Midtrans", "Railway", "Cloudinary"],
     period: "2025",
@@ -311,40 +311,40 @@ const projects: ExtendedProjectData[] = [
   },
   {
     id: "15",
-    title: "Undangan Digital Pernikahan",
+    title: "Digital Wedding Invitation",
     roleBadge: "Freelance • Mobile Web",
-    desc: "Web undangan pernikahan interaktif mobile-first menggunakan React, Vite, Tailwind CSS, dan Framer Motion — lengkap dengan countdown, peta lokasi, dan RSVP, deploy di Vercel.",
+    desc: "Responsive, mobile-first interactive wedding invitation web app crafted with React, Vite, Tailwind CSS, and Framer Motion — featuring countdowns, maps, and RSVP wishes on Vercel.",
     detailedDesc:
-      "Proyek freelance undangan pernikahan digital dengan estetika editorial modern dan performa tinggi di perangkat mobile, dibangun menggunakan alur kerja multi-agent.",
+      "Freelance digital wedding invitation prioritizing romantic editorial aesthetics and instant mobile loading performance, built using multi-agent collaboration workflows.",
     highlights: [
-      "Desain mobile-first dengan transisi halus Framer Motion",
-      "Countdown acara, galeri foto, peta lokasi interaktif, dan buku tamu RSVP",
-      "Live deployment super cepat di edge network Vercel",
+      "Editorial mobile-first layout with fluid Framer Motion transitions",
+      "Event countdown timer, interactive location maps, photo gallery, and RSVP guestbook",
+      "Fast global edge deployment on Vercel",
     ],
     tags: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Vercel"],
-    period: "Nov — Des 2026",
+    period: "Nov — Dec 2026",
     type: "Freelance",
     image: "/images/projects/undangan-digital.jpg",
     brushColor: "#d97706",
     github: "https://github.com/Greyari/e-undangan",
   },
 
-  // ─── GROUP 5: AKADEMIK & IOT ───────────────────────────────────────────────
+  // ─── GROUP 5: ACADEMIC & IOT ───────────────────────────────────────────────
   {
     id: "16",
     title: "Smart Parking & IoT (Sparking)",
-    roleBadge: "Akademik • AI & IoT",
-    desc: "Platform monitoring parkir real-time berbasis Laravel, YOLOv8, dan Raspberry Pi dengan fitur gambar polygon slot admin, notifikasi email Brevo, Cloudflare tunneling, Railway & Cloudinary.",
+    roleBadge: "Academic • AI & IoT",
+    desc: "Real-time parking monitoring platform built with Laravel, YOLOv8, and Raspberry Pi featuring admin camera polygon drawing, Brevo email alerts, Cloudflare tunneling, Railway & Cloudinary.",
     detailedDesc:
-      "Sistem cerdas end-to-end yang memadukan computer vision YOLOv8 pada Raspberry Pi dengan dashboard web Laravel. Admin dapat menggambar area polygon slot parkir langsung dari feed kamera, dilengkapi notifikasi Brevo dan tunneling Cloudflare.",
+      "End-to-end computer vision and IoT platform pairing YOLOv8 on Raspberry Pi edge hardware with a Laravel web dashboard. Admins can draw custom parking slot polygons directly over camera feeds with Brevo notifications and Cloudflare tunneling.",
     highlights: [
-      "Deteksi slot parkir real-time YOLOv8 + fitur admin polygon drawing langsung pada kamera",
-      "Notifikasi email otomatis via Brevo, penyimpanan gambar Cloudinary, dan Cloudflare Tunneling",
-      "Edge computing di Raspberry Pi terintegrasi ke cloud backend Laravel di Railway",
+      "Real-time YOLOv8 slot occupancy detection + interactive admin polygon drawing tool",
+      "Automated Brevo email notifications, Cloudinary image storage, and Cloudflare tunneling",
+      "Raspberry Pi edge inference synced with cloud Laravel dashboard on Railway",
     ],
     tags: ["Laravel", "YOLOv8", "Raspberry Pi", "Brevo", "Cloudflare", "Railway"],
     period: "Feb — Jul 2025",
-    type: "Akademik",
+    type: "Academic",
     image: "/images/projects/parking-smart.jpg",
     brushColor: "#292524",
     github: "https://github.com/Greyari",
@@ -352,13 +352,13 @@ const projects: ExtendedProjectData[] = [
   {
     id: "17",
     title: "Smart Inventory with RFID",
-    roleBadge: "Akademik • Hardware IoT",
-    desc: "Sistem inventaris web terhubung perangkat keras pembaca RFID RC522 untuk pelacakan aset otomatis, alur peminjaman barang, dan manajemen data inventaris real-time.",
+    roleBadge: "Academic • Hardware IoT",
+    desc: "Web inventory platform integrated with physical RFID RC522 readers for automated asset tracking, equipment borrowing workflows, and real-time stock visibility.",
     detailedDesc:
-      "Integrasi hardware pembaca RFID dengan backend web Laravel melalui serial port bridge listener untuk pencatatan otomatis serah-terima alat tanpa input manual serial number.",
+      "Hardware-to-web inventory solution linking RFID readers via a serial port bridge listener to a Laravel API backend for touchless equipment check-in and check-out.",
     tags: ["Laravel", "RFID", "MySQL", "IoT", "ESP32"],
     period: "Aug — Dec 2024",
-    type: "Akademik",
+    type: "Academic",
     image: "/images/projects/smart-rfid.jpg",
     brushColor: "#f59e0b",
     github: "https://github.com/Greyari",
@@ -539,7 +539,7 @@ function ProjectCard({
 
           <div className="flex items-center justify-between pt-4 border-t border-current/20">
             <span className="font-mono text-xs font-bold uppercase tracking-wider">
-              Buka Case Study
+              View Case Study
             </span>
             <span className="w-8 h-8 rounded-full bg-stone-900 text-amber-400 flex items-center justify-center font-bold shadow-sm">
               ↗
@@ -579,12 +579,12 @@ function ProjectCard({
 export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLDivElement>(null);
-  const [filter, setFilter] = useState<string>("Semua");
+  const [filter, setFilter] = useState<string>("All");
   const [showAll, setShowAll] = useState<boolean>(false);
   const [selectedProject, setSelectedProject] = useState<ExtendedProjectData | null>(null);
 
   const categories = [
-    { id: "Semua", label: "Semua", count: projects.length },
+    { id: "All", label: "All", count: projects.length },
     {
       id: "PT ASL Shipyard",
       label: "PT ASL Shipyard",
@@ -606,16 +606,16 @@ export default function Projects() {
       count: projects.filter((p) => p.type === "Freelance").length,
     },
     {
-      id: "Akademik",
-      label: "Akademik",
-      count: projects.filter((p) => p.type === "Akademik").length,
+      id: "Academic",
+      label: "Academic",
+      count: projects.filter((p) => p.type === "Academic").length,
     },
   ];
 
   const filteredByCategory =
-    filter === "Semua" ? projects : projects.filter((p) => p.type === filter);
+    filter === "All" ? projects : projects.filter((p) => p.type === filter);
   const visibleProjects =
-    showAll || filter !== "Semua" ? filteredByCategory : filteredByCategory.slice(0, 6);
+    showAll || filter !== "All" ? filteredByCategory : filteredByCategory.slice(0, 6);
 
   // Refresh GSAP ScrollTrigger & Lenis whenever project grid height changes
   useEffect(() => {
@@ -678,7 +678,7 @@ export default function Projects() {
                 key={cat.id}
                 onClick={() => {
                   setFilter(cat.id);
-                  if (cat.id === "Semua") {
+                  if (cat.id === "All") {
                     setShowAll(true);
                   }
                 }}
@@ -733,14 +733,14 @@ export default function Projects() {
               <br />
               <span className="text-stone-900">
                 {showAll
-                  ? "and more are in my GitHub."
+                  ? "and more are on my GitHub."
                   : `there are ${projects.length} projects in total.`}
               </span>
             </h3>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
-            {filter === "Semua" && (
+            {filter === "All" && (
               <button
                 type="button"
                 onClick={() => setShowAll((prev) => !prev)}
@@ -748,8 +748,8 @@ export default function Projects() {
               >
                 <span>
                   {showAll
-                    ? "Tampilkan 6 Featured Saja"
-                    : `Lihat Semua Project (${projects.length})`}
+                    ? "Show Featured Only (6)"
+                    : `View All Projects (${projects.length})`}
                 </span>
                 <span className="w-8 h-8 rounded-full bg-amber-500 text-stone-950 flex items-center justify-center group-hover:rotate-45 transition-transform">
                   ↗

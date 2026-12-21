@@ -65,31 +65,31 @@
 
     <!-- User Bubble -->
     <rect x="1140" y="264" width="348" height="74" rx="20" fill="#f59e0b"/>
-    <text x="1164" y="296" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Apakah layanan pembuatan HRIS</text>
-    <text x="1164" y="318" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">tersedia untuk server on-premise?</text>
+    <text x="1164" y="296" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Can your HRIS solution be deployed</text>
+    <text x="1164" y="318" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">on our on-premises Linux servers?</text>
 
     <!-- AI Response Bubble -->
     <rect x="974" y="362" width="430" height="148" rx="20" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1.5"/>
-    <text x="998" y="396" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">Ya! Kami menyediakan solusi HRIS Web &amp;</text>
-    <text x="998" y="420" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">Mobile (Laravel + Flutter) yang dapat</text>
-    <text x="998" y="444" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">di-deploy langsung di server lokal Linux</text>
-    <text x="998" y="468" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">maupun cloud enterprise Anda.</text>
+    <text x="998" y="396" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">Yes! Our Web &amp; Mobile HRIS (Laravel</text>
+    <text x="998" y="420" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">+ Flutter) deploys seamlessly on your</text>
+    <text x="998" y="444" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">internal on-prem Linux servers as well</text>
+    <text x="998" y="468" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">as cloud enterprise environments.</text>
     <text x="998" y="494" font-family="ui-monospace, monospace" font-size="11" fill="#b45309">⚡ Generated in 0.14s via Groq API</text>
 
     <!-- User Bubble 2 -->
     <rect x="1186" y="536" width="302" height="58" rx="20" fill="#f59e0b"/>
-    <text x="1212" y="571" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Bisa jadwalkan demo minggu ini?</text>
+    <text x="1212" y="571" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Can we schedule a demo this week?</text>
 
     <!-- AI Response Bubble 2 -->
     <rect x="974" y="618" width="416" height="122" rx="20" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1.5"/>
-    <text x="998" y="652" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">Tentu! Tim kami siap mendemokan sistem</text>
-    <text x="998" y="676" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">secara online atau on-site di Batam.</text>
+    <text x="998" y="652" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">Absolutely! Our team is ready for an</text>
+    <text x="998" y="676" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1c1917">online or on-site walkthrough in Batam.</text>
     <rect x="998" y="694" width="186" height="32" rx="16" fill="#1c1917"/>
     <text x="1024" y="715" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fbbf24">Book Consultation →</text>
 
     <!-- Input Bar -->
     <rect x="968" y="838" width="524" height="54" rx="27" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.5"/>
-    <text x="996" y="870" font-family="system-ui, sans-serif" font-size="14" fill="#a8a29e">Ketik pertanyaan tentang layanan kami...</text>
+    <text x="996" y="870" font-family="system-ui, sans-serif" font-size="14" fill="#a8a29e">Ask anything about our services...</text>
     <circle cx="1464" cy="865" r="20" fill="#1c1917"/>
     <text x="1457" y="871" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#fbbf24">↑</text>
   </g>

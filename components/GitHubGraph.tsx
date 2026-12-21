@@ -31,10 +31,10 @@ function getColor(count: number): string {
   return "bg-amber-500 border-amber-600";
 }
 
-function formatIndoDate(dateStr: string): string {
+function formatEnglishDate(dateStr: string): string {
   try {
     const d = new Date(dateStr);
-    return new Intl.DateTimeFormat("id-ID", {
+    return new Intl.DateTimeFormat("en-US", {
       weekday: "long",
       day: "numeric",
       month: "long",
@@ -145,7 +145,7 @@ export default function GitHubGraph() {
     const d = new Date(firstDay.date);
     if (d.getDate() <= 7) {
       months.push({
-        label: d.toLocaleString("id-ID", { month: "short" }),
+        label: d.toLocaleString("en-US", { month: "short" }),
         col: i,
       });
     }
@@ -176,7 +176,7 @@ export default function GitHubGraph() {
               </span>
             </div>
             <p className="text-xs font-mono text-stone-500 mt-0.5">
-              Sinkronisasi otomatis dari github.com/Greyari • 52 Minggu Terakhir
+              Auto-synced from github.com/Greyari • Last 52 Weeks
             </p>
           </div>
         </div>
@@ -239,7 +239,7 @@ export default function GitHubGraph() {
                     <button
                       key={di}
                       type="button"
-                      aria-label={`${day.contributionCount} kontribusi pada ${day.date}`}
+                      aria-label={`${day.contributionCount} contributions on ${day.date}`}
                       onMouseEnter={() => setHoveredDay(day)}
                       onMouseLeave={() => setHoveredDay(null)}
                       onClick={() => handleSelectDay(day)}
@@ -275,12 +275,12 @@ export default function GitHubGraph() {
                   </div>
                   <div>
                     <h4 className="font-display font-bold text-stone-900 text-sm sm:text-base">
-                      {formatIndoDate(displayedDay.date)}
+                      {formatEnglishDate(displayedDay.date)}
                     </h4>
                     <p className="font-mono text-xs text-amber-900">
                       {displayedDay.contributionCount > 0
-                        ? `${displayedDay.contributionCount} commit / kontribusi tercatat di GitHub @Greyari`
-                        : "Tidak ada commit publik pada tanggal ini."}
+                        ? `${displayedDay.contributionCount} commits / contributions recorded on GitHub @Greyari`
+                        : "No public commits recorded on this date."}
                     </p>
                   </div>
                 </div>
@@ -292,7 +292,7 @@ export default function GitHubGraph() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-stone-900 text-white font-mono text-xs font-bold uppercase tracking-wider hover:bg-amber-500 hover:text-stone-950 transition-colors shadow-xs"
                   >
-                    <span>Buka di GitHub</span>
+                    <span>Open on GitHub</span>
                     <span className="text-amber-400">↗</span>
                   </a>
                   <button
@@ -300,7 +300,7 @@ export default function GitHubGraph() {
                     onClick={() => setSelectedDay(null)}
                     className="px-3.5 py-2 rounded-full bg-white text-stone-700 border border-stone-300 font-mono text-xs font-bold hover:bg-stone-100 hover:text-stone-950 transition-colors cursor-pointer"
                   >
-                    Tutup ×
+                    Close ×
                   </button>
                 </div>
               </div>
@@ -315,17 +315,17 @@ export default function GitHubGraph() {
                   <strong className="text-stone-900">
                     {hoveredDay.contributionCount} contributions
                   </strong>{" "}
-                  pada tanggal{" "}
+                  on{" "}
                   <span className="text-amber-700 font-semibold">
                     {hoveredDay.date}
                   </span>{" "}
                   <span className="text-stone-400 text-[11px]">
-                    (Klik untuk info lengkap)
+                    (Click for full details)
                   </span>
                 </span>
               ) : (
                 <span>
-                  Arahkan atau klik kotak untuk melihat detail kontribusi harian{" "}
+                  Hover or click any square to inspect daily contributions{" "}
                   <a
                     href="https://github.com/Greyari"
                     target="_blank"

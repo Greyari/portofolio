@@ -9,36 +9,36 @@ interface FaqItem {
 
 const faqs: FaqItem[] = [
   {
-    q: "Project seperti apa saja yang biasa kamu kerjakan?",
-    a: "Saya mengerjakan pengembangan sistem skala penuh (Full-Stack): mulai dari aplikasi web enterprise (HRIS, POS, Inventory, E-Commerce), aplikasi mobile cross-platform dengan Flutter, hingga sistem cerdas berbasis Computer Vision (YOLO) dan perangkat IoT (Raspberry Pi & RFID).",
+    q: "What kind of projects do you typically build?",
+    a: "I build end-to-end production systems: enterprise internal web platforms (Visitor Management, Crewing, HSE Reporting, Ship Agency Invoicing, HRIS), bilingual public corporate websites (Tbk & shipyard profiles), cross-platform Flutter mobile apps, .NET 8 WPF desktop software, and AI/IoT systems.",
   },
   {
-    q: "Apa tech stack utama yang paling sering kamu gunakan?",
-    a: "Untuk sisi backend saya mengandalkan Laravel (PHP), .NET (C#), dan Python dengan database MySQL atau SQL Server. Di sisi frontend dan mobile saya menggunakan Next.js, React, TypeScript, Tailwind CSS, serta Flutter.",
+    q: "What is your core technology stack?",
+    a: "On the backend I specialize in Laravel 13 (PHP 8.3), PostgreSQL, SQL Server, and .NET 8 (C#). On the frontend and mobile side I work with React 19, TypeScript, Next.js 14, Astro 5, Tailwind CSS v4, shadcn/Radix UI, and Flutter + Firebase.",
   },
   {
-    q: "Bisa bangun sistem dari nol atau lanjutkan project yang sudah berjalan?",
-    a: "Keduanya bisa! Saya terbiasa merancang arsitektur database dan sistem dari nol (from scratch) maupun masuk ke codebase yang sudah ada untuk refactoring, penambahan fitur baru, optimasi performa query, atau integrasi payment gateway seperti Midtrans.",
+    q: "Can you build from scratch or jump into an existing codebase?",
+    a: "Both! I regularly architect databases and applications from scratch, and I also step into legacy systems for large-scale migrations (1.5M+ rows SQL Server → PostgreSQL), N+1 query optimization, security audits, and CI/CD modernization.",
   },
   {
-    q: "Bagaimana jika project butuh integrasi AI kamera atau hardware IoT?",
-    a: "Itu salah satu spesialisasi saya. Saya berpengalaman mengintegrasikan model deteksi objek YOLO secara real-time dengan Raspberry Pi, kamera pengawas, dan sensor RFID yang terhubung langsung ke dashboard monitoring berbasis web.",
+    q: "Do you handle DevOps, Docker, and cloud deployments?",
+    a: "Yes. I configure end-to-end GitHub Actions CI/CD pipelines for both on-premises Windows/Apache servers (self-hosted runners) and cloud platforms including Docker containers, Microsoft Azure (Static Web Apps, App Service, Blob Storage), Vercel, and Railway.",
   },
   {
-    q: "Berapa lama estimasi waktu pengerjaan sebuah project?",
-    a: "Bergantung pada kompleksitas fitur. Landing page atau company profile interaktif biasanya memakan waktu 1–2 minggu, sedangkan sistem informasi full-stack (seperti POS, HRIS, atau dashboard IoT) berkisar antara 3–8 minggu dengan milestone mingguan yang transparan.",
+    q: "How long does a typical project take?",
+    a: "It depends on scope and complexity. Interactive corporate websites or landing pages typically take 1–2 weeks, while full-stack enterprise systems (with RBAC, reporting, i18n, and automated tests) take 3–8 weeks with clear weekly milestones.",
   },
   {
-    q: "Bagaimana alur kerja sama jika saya berada di luar kota Batam?",
-    a: "Sangat fleksibel! Sebagian besar project freelance saya dikerjakan secara remote. Komunikasi berjalan rutin melalui WhatsApp, Google Meet/Zoom, dan progress dapat dipantau langsung melalui staging server (Vercel/Railway) serta repositori GitHub.",
+    q: "How do we collaborate if we are working remotely?",
+    a: "Very smoothly! I collaborate remotely via WhatsApp, Google Meet/Zoom, and GitHub, with live staging previews (Azure / Vercel / Railway) and clean automated test suites so you can track progress transparently at every step.",
   },
   {
-    q: "Apakah termasuk bantuan deployment ke server dan garansi maintenance?",
-    a: "Tentu. Saya menangani proses deployment sampai sistem live sepenuhnya (baik di Cloud seperti Railway, Vercel, Cloudflare, maupun Linux VPS/server internal) disertai masa garansi bug-fix dan dokumentasi penggunaan.",
+    q: "Do you also work with AI and IoT hardware integrations?",
+    a: "Definitely. I've built real-time YOLOv8 computer vision parking systems on Raspberry Pi, RFID asset tracking dashboards, and ultra-low-latency Groq AI customer support assistants integrated into Next.js.",
   },
   {
-    q: "Ngomong-ngomong, kenapa ada kucing tidur di sebelah kiri?",
-    a: "Itu asisten Chief Debugging Officer saya. Secara teknis dia tidak menulis baris kode apa pun, tapi dia sangat ahli tidur telentang sepanjang sesi coding malam dan memastikan suasana kerja tetap santai.",
+    q: "By the way, why is there a sleeping cat on the left?",
+    a: "That's my Chief Debugging Officer. Technically he doesn't write a single line of code, but he's an expert at napping through late-night deployments and keeping the engineering vibe calm.",
   },
 ];
 
@@ -66,7 +66,7 @@ export default function FaqSection() {
             </h2>
 
             <p className="text-stone-500 text-sm sm:text-base max-w-sm leading-relaxed mb-8">
-              Klik pertanyaan di sebelah kanan untuk melihat jawaban langsung ala ruang obrolan.
+              Click any question on the right to see the answer in chat-bubble style.
             </p>
           </div>
 

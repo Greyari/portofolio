@@ -18,7 +18,7 @@ export interface ProjectData {
     | "PT Kreatif Sistem"
     | "Personal"
     | "Freelance"
-    | "Akademik";
+    | "Academic";
   featured?: boolean;
   image?: string;
   link?: string;
@@ -80,7 +80,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         <button
           onClick={onClose}
           className="absolute top-5 right-5 z-20 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-900 hover:text-amber-400 text-stone-700 flex items-center justify-center transition-colors cursor-pointer"
-          aria-label="Tutup modal"
+          aria-label="Close modal"
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} className="w-4 h-4">
             <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -129,7 +129,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         {project.highlights && project.highlights.length > 0 && (
           <div className="mb-5 p-4 rounded-2xl bg-stone-50 border border-stone-200/80">
             <span className="font-mono text-[11px] font-bold text-stone-500 uppercase tracking-wider block mb-2.5">
-              Pencapaian &amp; Fitur Utama
+              Key Highlights &amp; Features
             </span>
             <ul className="space-y-1.5">
               {project.highlights.map((item, idx) => (
@@ -148,7 +148,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             {project.challenge && (
               <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200/70">
                 <span className="font-mono text-xs font-semibold text-stone-400 uppercase tracking-wider block mb-1">
-                  Tantangan / Challenge
+                  Challenge
                 </span>
                 <p className="text-xs text-stone-600 leading-relaxed">
                   {project.challenge}
@@ -158,7 +158,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             {project.solution && (
               <div className="p-4 rounded-2xl bg-amber-50/60 border border-amber-200/60">
                 <span className="font-mono text-xs font-semibold text-amber-700 uppercase tracking-wider block mb-1">
-                  Solusi &amp; Arsitektur
+                  Solution &amp; Architecture
                 </span>
                 <p className="text-xs text-stone-700 leading-relaxed">
                   {project.solution}
@@ -171,7 +171,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         {/* Tech Stack */}
         <div className="mb-7 border-t border-stone-100 pt-5">
           <span className="font-mono text-xs font-semibold text-stone-400 uppercase tracking-wider block mb-3">
-            Teknologi &amp; Tools
+            Tech Stack &amp; Tools
           </span>
           <div className="flex flex-wrap gap-2">
             {project.tags.map((tag) => (
@@ -205,7 +205,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 text-stone-950 hover:bg-stone-900 hover:text-amber-400 text-xs font-mono font-bold uppercase tracking-wider transition-colors shadow-xs"
             >
-              <span>Kunjungi Live Site</span>
+              <span>Visit Live Site</span>
               <span>↗</span>
             </a>
           )}
@@ -213,7 +213,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             onClick={onClose}
             className="px-5 py-2.5 rounded-full bg-stone-900 text-white hover:bg-stone-800 text-xs font-mono font-bold uppercase tracking-wider transition-colors cursor-pointer"
           >
-            Tutup
+            Close
           </button>
         </div>
       </div>

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 
 const navLinks = [
-  { label: "Beranda", href: "#overview" },
+  { label: "Home", href: "#overview" },
   { label: "About", href: "#about" },
   { label: "Selected Works", href: "#projects" },
   { label: "My Thing", href: "#services" },

@@ -571,7 +571,7 @@ export default function Contact() {
 
           {/* Bottom Bar */}
           <div className="max-w-6xl w-full mx-auto flex justify-between font-mono text-xs font-bold text-stone-950/75">
-            <span>Batam, Kepulauan Riau — Indonesia</span>
+            <span>Batam, Riau Islands — Indonesia</span>
             <span>WIB (UTC+7)</span>
           </div>
         </div>

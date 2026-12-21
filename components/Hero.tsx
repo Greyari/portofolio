@@ -107,10 +107,10 @@ export default function Hero() {
 
           {/* Narrative Statement */}
           <p className="text-stone-600 text-base sm:text-lg md:text-xl leading-relaxed max-w-xl mb-7 opacity-0">
-            Full-stack Developer yang merancang sistem enterprise dari nol —
-            mulai dari arsitektur backend tangguh &amp; migrasi jutaan data,
-            pipeline Docker/Azure, hingga antarmuka modern yang terasa{" "}
-            <em>smooth</em> dan presisi.
+            Full-Stack Software Engineer building production enterprise systems
+            from scratch — from resilient backend architectures &amp;
+            million-row migrations to Docker/Azure pipelines and refined modern
+            interfaces.
           </p>
 
           {/* Key Tech Badges */}
@@ -140,7 +140,7 @@ export default function Hero() {
               href="#projects"
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-amber-500 hover:text-stone-950 transition-all duration-300 shadow-md hover:shadow-amber-200"
             >
-              <span>Lihat Selected Works</span>
+              <span>Explore Selected Works</span>
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -173,7 +173,7 @@ export default function Hero() {
                   d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"
                 />
               </svg>
-              <span>{copied ? "Email Tersalin! ✓" : "Salin Email"}</span>
+              <span>{copied ? "Email Copied! ✓" : "Copy Email"}</span>
             </button>
           </div>
         </div>

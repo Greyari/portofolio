@@ -65,7 +65,7 @@ const techSpotlights: TechSpotlight[] = [
     level: "Core Specialist",
     percent: 96,
     usage:
-      "5 sistem internal maritim (VMS Core, Crewing, HSE/SRP, Safety Training, Agency), Sanctum/Passport OAuth2, Spatie RBAC, queue workers, dan DomPDF/Excel.",
+      "5 internal maritime systems (VMS Core, Crewing, HSE/SRP, Safety Training, Agency), Sanctum/Passport OAuth2, Spatie RBAC, queue workers, and DomPDF/Excel reporting.",
     tags: ["Laravel 13", "Sanctum & Passport", "Spatie RBAC", "Queue & Export"],
     accent: "#FF2D20",
   },
@@ -76,7 +76,7 @@ const techSpotlights: TechSpotlight[] = [
     level: "Core Specialist",
     percent: 94,
     usage:
-      "Aplikasi enterprise React 19 + Vite + Tailwind v4 + shadcn/Radix, TanStack Query, Zustand, i18next (1.935+ key), serta website company profile Astro 5 & Next.js.",
+      "Enterprise React 19 + Vite + Tailwind v4 + shadcn/Radix apps, TanStack Query, Zustand, i18next (1,935+ keys), and bilingual Astro 5 & Next.js corporate sites.",
     tags: ["React 19", "TypeScript", "Next.js & Astro 5", "Tailwind v4 & shadcn"],
     accent: "#171717",
   },
@@ -87,7 +87,7 @@ const techSpotlights: TechSpotlight[] = [
     level: "Production Ready",
     percent: 88,
     usage:
-      "Aplikasi mobile Flutter + Firebase Firestore (Personal Finance Tracker, HRIS) serta software presentasi panggung gereja ChurchStage berbasis .NET 8 WPF + LibVLCSharp.",
+      "Cross-platform Flutter + Firebase Firestore mobile apps (Personal Finance Tracker, HRIS) and ChurchStage native desktop presentation software in .NET 8 WPF + LibVLCSharp.",
     tags: ["Flutter & Dart", "Firebase Firestore", "C# .NET 8 WPF", "MVVM"],
     accent: "#02569B",
   },
@@ -98,7 +98,7 @@ const techSpotlights: TechSpotlight[] = [
     level: "Core Specialist",
     percent: 94,
     usage:
-      "Migrasi 1,5 juta+ baris data legacy (SQL Server → PostgreSQL), optimasi query N+1, indexing transaksi tinggi, MySQL, serta SQLite in-memory testing.",
+      "Led 1.5M+ row legacy migrations (SQL Server → PostgreSQL), N+1 query elimination, high-transaction indexing, MySQL, and SQLite in-memory CI testing.",
     tags: ["PostgreSQL", "SQL Server", "Data Migration 1.5M+", "SQLite & MySQL"],
     accent: "#00758F",
   },
@@ -109,7 +109,7 @@ const techSpotlights: TechSpotlight[] = [
     level: "Production Ops",
     percent: 90,
     usage:
-      "Pipeline CI/CD GitHub Actions (self-hosted runner on-prem per yard & cloud), container Docker, Azure Static Web Apps, App Service, Blob Storage, dan Vercel.",
+      "GitHub Actions CI/CD pipelines (on-prem self-hosted runners & cloud), Docker containers, Microsoft Azure Static Web Apps, App Service, Blob Storage, and Vercel.",
     tags: ["Docker", "Azure Cloud", "GitHub Actions", "On-Prem & Vercel"],
     accent: "#d97706",
   },
@@ -120,7 +120,7 @@ const techSpotlights: TechSpotlight[] = [
     level: "Advanced",
     percent: 88,
     usage:
-      "Computer vision YOLOv8 + Raspberry Pi & RFID, pengujian otomatis PHPUnit (166+ tests), Vitest, Playwright, Lighthouse CI, serta AI-assisted engineering.",
+      "YOLOv8 computer vision on Raspberry Pi & RFID hardware, automated testing with PHPUnit (166+ tests), Vitest, Playwright, Lighthouse CI, and AI-assisted development.",
     tags: ["YOLOv8 & IoT", "PHPUnit & Vitest", "Playwright", "AI Agents"],
     accent: "#f59e0b",
   },
@@ -140,19 +140,19 @@ const ecosystemTools = [
 ];
 
 const stats = [
-  { value: 17, suffix: "+", label: "Project Selesai", sub: "Enterprise, Tbk & Personal" },
-  { value: 5, suffix: "+", label: "Sistem Enterprise", sub: "PT ASL Shipyard & Maritim" },
-  { value: 990, suffix: "+", label: "GitHub Commits", sub: "12 Bulan Terakhir" },
+  { value: 17, suffix: "+", label: "Projects Delivered", sub: "Enterprise, Tbk & Personal" },
+  { value: 5, suffix: "+", label: "Enterprise Systems", sub: "Maritime & Shipyard" },
+  { value: 990, suffix: "+", label: "GitHub Commits", sub: "Last 12 Months" },
   { value: 200, suffix: "+", label: "Automated Tests", sub: "PHPUnit, Flutter & Vitest" },
 ];
 
 export default function Skills() {
   const sectionRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLDivElement>(null);
-  const [activeDomain, setActiveDomain] = useState<string>("Semua");
+  const [activeDomain, setActiveDomain] = useState<string>("All");
 
   const domains = [
-    "Semua",
+    "All",
     "Backend & API",
     "Frontend & Mobile",
     "AI & IoT Edge",
@@ -160,7 +160,7 @@ export default function Skills() {
   ];
 
   const filteredTech =
-    activeDomain === "Semua"
+    activeDomain === "All"
       ? techSpotlights
       : techSpotlights.filter((t) => t.domain === activeDomain);
 

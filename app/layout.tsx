@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     description:
       "Engineering robust backend architectures, modern web interfaces, and AI/IoT solutions.",
     type: "website",
-    locale: "id_ID",
+    locale: "en_US",
   },
 };
 
@@ -63,7 +63,7 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang="id"
+      lang="en"
       className={cn(
         dmSerifDisplay.variable,
         instrumentSans.variable,

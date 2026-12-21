@@ -132,14 +132,14 @@ export default function ProfileShowcase() {
             </h2>
 
             <p className="text-stone-600 text-base sm:text-lg leading-relaxed mb-4">
-              Halo, saya <strong className="text-stone-900">Grey Ari Daniel Simatupang</strong> — Full-Stack Software Engineer lulusan D3 Teknik Informatika{" "}
-              <strong className="text-stone-900">Politeknik Negeri Batam (IPK 3.81 / 4.00)</strong>. Saat ini berkarya sebagai{" "}
-              <strong className="text-stone-900">Full-Stack Developer &amp; IT Operations di PT ASL Shipyard Indonesia</strong>, setelah sebelumnya magang sebagai Software Developer di{" "}
+              Hi, I&apos;m <strong className="text-stone-900">Grey Ari Daniel Simatupang</strong> — a Full-Stack Software Engineer and Informatics Engineering graduate from{" "}
+              <strong className="text-stone-900">Politeknik Negeri Batam (GPA 3.81 / 4.00)</strong>. I currently work as a{" "}
+              <strong className="text-stone-900">Full-Stack Developer &amp; IT Operations at PT ASL Shipyard Indonesia</strong>, following my software engineering internship at{" "}
               <strong className="text-stone-900">PT Kreatif Sistem Indonesia</strong>.
             </p>
 
             <p className="text-stone-600 text-sm sm:text-base leading-relaxed mb-6">
-              Berpengalaman membangun 5+ sistem enterprise maritim (VMS, Crewing, HSE/SRP, Safety Training, Ship Agency), memimpin migrasi 1,5 juta+ baris data SQL Server → PostgreSQL, merilis 2 website company profile korporasi (termasuk emiten Tbk), serta menangani CI/CD Docker, Microsoft Azure, dan operasional IT lapangan.
+              Experienced in delivering 5+ maritime enterprise systems (VMS, Crewing, HSE/SRP, Safety Training, Ship Agency), leading 1.5M+ row SQL Server → PostgreSQL migrations, shipping 2 bilingual corporate websites (including a public Tbk company), and managing Docker, Microsoft Azure, and on-site IT infrastructure.
             </p>
 
             {/* Certifications & Education Credentials Strip */}
@@ -186,7 +186,7 @@ export default function ProfileShowcase() {
                   href="#contact"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-stone-900 text-white text-xs font-mono font-bold uppercase tracking-wider hover:bg-amber-500 hover:text-stone-950 transition-colors shadow-xs"
                 >
-                  <span>Mulai Diskusi</span>
+                  <span>Start a Conversation</span>
                   <span>→</span>
                 </a>
                 <a
