@@ -9,171 +9,284 @@ gsap.registerPlugin(ScrollTrigger);
 
 export interface ExtendedProjectData extends ProjectData {
   id: string;
-  image?: string; // Kosong dulu sekarang, siap diisi path foto kapan saja (misal: "/projects/parking.jpg")
+  image: string;
   brushColor: string;
 }
 
 const projects: ExtendedProjectData[] = [
   {
     id: "01",
-    title: "Parking Smart Batam",
-    desc: "Sistem pemantauan parkir dan lalu lintas real-time berbasis AI dan IoT. Mengintegrasikan model YOLO untuk deteksi ketersediaan slot parkir melalui perangkat IoT, dilengkapi dashboard, autentikasi, statistik, dan modul monitoring real-time.",
+    title: "VMS Core — Visitor Management",
+    desc: "Sistem pencatatan tamu & kru kapal enterprise di pos jaga galangan kapal. Migrasi 1,5 juta+ baris data SQL Server → PostgreSQL, 1.935 key i18n EN/ID, cetak visitor pass continuous form, dan CI/CD multi-yard.",
     detailedDesc:
-      "Sistem cerdas end-to-end yang memadukan computer vision YOLOv8 pada hardware Raspberry Pi dengan web dashboard Laravel. Sistem membaca frame video dari kamera pengawas, mendeteksi polygon koordinat parkir, dan menyajikan status ketersediaan secara real-time kepada pengendara.",
+      "Sistem Visitor Management System (VMS Core) berskala enterprise untuk operasional pos jaga galangan kapal. Mencakup check-in/out tamu dan kru kapal, cetak visitor pass pada kertas continuous form, audit trail petugas per shift, export PDF/Excel streaming, serta arsitektur multi-yard via CI/CD GitHub Actions self-hosted runner.",
+    highlights: [
+      "Migrasi 1,5 juta+ baris data dari VMS lama (SQL Server → PostgreSQL) termasuk ~1,21 juta riwayat data & ~147 ribu visitor",
+      "Dukungan penuh 2 bahasa (EN/ID) dengan 1.935 key i18n dan pengecekan otomatis via npm run i18n:check",
+      "Export laporan PDF & Excel streaming, perbaikan limitasi 1.474 lokasi, dan reklasifikasi kapal otomatis (barge/tugboat)",
+      "Pipeline CI/CD GitHub Actions on-prem per yard & perencanaan containerization Docker",
+    ],
     challenge:
-      "Deteksi akurat slot parkir di bawah berbagai kondisi pencahayaan dan optimasi framerate video feed pada perangkat edge computing dengan resource terbatas.",
+      "Migrasi 1,5 juta+ baris data legacy dengan relasi kompleks, unique constraint kru/kapal, serta kebutuhan zero-downtime dan branding multi-yard.",
     solution:
-      "Pipeline preprocessing frame gambar, model YOLO yang di-quantize untuk efisiensi CPU edge, tunneling aman via Railway, dan WebSocket/polling untuk visualisasi slot real-time.",
-    tags: ["Laravel", "YOLOv8", "IoT", "Raspberry Pi", "MySQL"],
-    period: "Feb — Jul 2025",
-    type: "Akademik",
+      "Script migrasi bertahap dengan validasi integritas & auto check-out, React 19 + TanStack Query + shadcn/Radix di frontend, serta Laravel 13 + PostgreSQL + Spatie Permission di backend.",
+    tags: ["React 19", "TypeScript", "Laravel 13", "PostgreSQL", "Docker", "GitHub Actions"],
+    period: "Sep — Des 2026",
+    type: "Enterprise",
     featured: true,
+    image: "/images/projects/vms-core.jpg",
     brushColor: "#f59e0b",
     github: "https://github.com/Greyari",
   },
   {
     id: "02",
-    title: "HR Information System",
-    desc: "Backend HRIS cross-platform (Mobile & Web) menggunakan Laravel. Menangani manajemen karyawan, absensi, dan penggajian. Deploy ke server internal Linux/Lubuntu. Bagian dari program magang di PT Kreatif System Indonesia.",
+    title: "Crewing System — Manajemen Kru",
+    desc: "Sistem manajemen kru kapal, penugasan armada, kehadiran, dan payroll berbasis Laravel 13 + React 19 dengan RBAC, masking data pribadi (NIK/NPWP/BPJS), Azure Blob, serta 166 automated tests lulus.",
     detailedDesc:
-      "Solusi HRIS enterprise yang menghubungkan aplikasi mobile Flutter untuk absensi presensi pegawai dengan portal web admin Laravel untuk payroll dan rekapitulasi data. Dijalankan pada server intranet Linux mandiri dengan keamanan jaringan terisolasi.",
+      "Platform enterprise untuk mengelola seluruh siklus penugasan kru kapal, manajemen armada, absensi, dan penggajian (payroll). Dilengkapi keamanan akses berbasis peran (Admin, Finance, Direktur), masking data sensitif, serta export CSV penugasan dengan filter dinamis.",
+    highlights: [
+      "166 automated test lulus dengan migrasi test CI GitHub Actions ke SQLite in-memory",
+      "RBAC bertingkat (Admin, Finance, Direktur) & masking data pribadi (NIK, NPWP, BPJS)",
+      "Hapus kapal aman (diblokir bila masih aktif dipakai), reaktivasi kru, dan export CSV penugasan",
+      "Arsitektur Docker (nginx + supervisord) dengan penyimpanan dokumen di Azure Blob Storage",
+    ],
     challenge:
-      "Sinkronisasi data absensi karyawan lapangan secara real-time serta kalkulasi otomatis rumus payroll yang kompleks sesuai regulasi perusahaan.",
+      "Menjaga integritas data penugasan kru pada kapal aktif sekaligus melindungi data sensitif karyawan sesuai standar keamanan internal.",
     solution:
-      "Arsitektur RESTful API stateless dengan token authentication, database trigger & background queuing untuk perhitungan gaji, serta script deployment otomatis di server Lubuntu.",
-    tags: ["Laravel", "Flutter", "MySQL", "Linux / Lubuntu", "REST API"],
-    period: "2025 — 2026",
-    type: "Magang",
+      "Implementasi Laravel Passport OAuth2, Zod + React Hook Form validation, policy RBAC ketat, dan seeder demo komprehensif untuk seluruh skenario.",
+    tags: ["Laravel 13", "React 19", "Passport", "Azure Blob", "Docker", "i18next"],
+    period: "Sep — Des 2026",
+    type: "Enterprise",
     featured: true,
+    image: "/images/projects/crewing-system.svg",
     brushColor: "#1c1917",
     github: "https://github.com/Greyari",
   },
   {
     id: "03",
-    title: "POS & PC Builder System",
-    desc: "Sistem POS dan inventory full-stack dengan simulasi rakit PC, logika kompatibilitas komponen otomatis, dan integrasi Midtrans payment gateway. Deploy di Railway dengan Cloudinary sebagai storage.",
+    title: "Agency — Ship Tariff & Invoicing",
+    desc: "Mesin perhitungan tarif keagenan kapal otomatis berbasis Gross Tonnage (Port dues, Pilotage, Light dues, VTS, Escort Tug), quotation, dashboard operasional multi-kurs (USD/MYR/SGD) di Azure App Service.",
     detailedDesc:
-      "Platform e-commerce dan point of sale khusus retail komputer dengan fitur unik: algoritma verifikasi soket CPU, motherboard, dan TDP daya secara real-time saat pengguna merakit PC custom, terintegrasi pembayaran digital Midtrans.",
+      "Sistem operasional keagenan kapal yang mengotomatisasi kalkulasi tarif pelabuhan berdasarkan Gross Tonnage (termasuk kombinasi tug + barge) dengan berbagai model rumus (blok GT, tiered, per jam, custom), pembuatan quotation, dan penerbitan invoice.",
+    highlights: [
+      "Mesin perhitungan tarif otomatis berbasis Gross Tonnage untuk Port dues, Pilotage, Light dues, VTS, dan Escort Tug",
+      "Dashboard operasional baru memantau kunjungan kapal, invoice terbit, dan kurs USD/MYR/SGD",
+      "Optimasi performa besar-besaran: eliminasi query N+1, pembersihan dead code, dan audit bug",
+      "Deploy container Docker di Azure App Service & visualisasi alur kerja via React Flow",
+    ],
     challenge:
-      "Menangani matriks kompatibilitas antar puluhan jenis soket prosesor, form-factor casing, dan batas daya PSU tanpa membebani performa browser.",
+      "Menangani variasi rumus tarif pelabuhan yang kompleks (blok GT, tiered, per jam) serta mengatasi crash-loop container saat deployment Azure App Service.",
     solution:
-      "Struktur database relational terindeks, middleware validasi spesifikasi komponen dinamis di backend Laravel, dan integrasi webhook Midtrans yang aman.",
-    tags: ["Laravel", "MySQL", "Midtrans", "Railway", "Cloudinary"],
-    period: "2025",
-    type: "Freelance",
+      "Modular tariff rule engine di Laravel 13, eager-loading untuk menghilangkan N+1 query, dan perbaikan entrypoint script container Docker.",
+    tags: ["Laravel 13", "React 19", "React Flow", "Docker", "Azure App Service", "DomPDF"],
+    period: "Okt — Des 2026",
+    type: "Enterprise",
     featured: true,
+    image: "/images/projects/agency-tariff.jpg",
     brushColor: "#d97706",
     github: "https://github.com/Greyari",
   },
   {
     id: "04",
-    title: "Corporate Web & Groq AI",
-    desc: "Website perusahaan dengan Next.js dan integrasi chatbot berbasis Groq AI dengan latency ultra-rendah untuk otomatisasi customer support 24/7. Deploy ke Vercel.",
+    title: "PT Capitol Nusantara Indonesia Tbk",
+    desc: "Website company profile emiten maritim terbuka (IDX: CANI) yang dibangun dari nol dengan desain editorial non-template, multi-bahasa EN/ID, halaman armada & PDF spesifikasi, serta laporan investor.",
     detailedDesc:
-      "Implementasi antarmuka corporate masa kini yang mengintegrasikan LLM inference dari Groq AI untuk melayani pertanyaan klien secara instan dengan prompt grounding profil perusahaan.",
+      "Redesign dan pengembangan penuh website company profile perusahaan pelayaran terbuka (Tbk) dengan fokus pada kredibilitas investor dan performa tinggi. Dilengkapi Media Center (press release & berita), katalog armada lengkap dengan dokumen spesifikasi PDF, profil Dewan Direksi/Komisaris, dan laporan keuangan.",
+    highlights: [
+      "Live di produksi (cani.cemaraintan.id) menggunakan Azure Static Web Apps",
+      "Dukungan penuh 2 bahasa (EN/ID), Media Center, katalog armada & laporan investor Tbk",
+      "Optimasi gambar WebP responsif, perbaikan UX mobile iPhone, sitemap SEO, dan 0 error oxlint",
+      "Animasi halus berbasis Framer Motion dan Lenis smooth scroll",
+    ],
     challenge:
-      "Memastikan respon chatbot cepat tanpa jeda yang mengganggu pengunjung dan menjaga konsistensi tone respon AI.",
+      "Menghadirkan tampilan korporasi maritim terbuka (Tbk) yang elegan, terpercaya, dan tidak terasa seperti template standar.",
     solution:
-      "Server-side streaming API route di Next.js dengan Groq SDK berkecepatan tinggi serta caching respon statis di edge network Vercel.",
-    tags: ["Next.js", "TypeScript", "Groq AI", "Vercel"],
-    period: "2025",
-    type: "Magang",
+      "Desain sistem editorial custom dengan React 19, Vite, Tailwind v4, Framer Motion, serta optimasi aset dan metadata SEO menyeluruh.",
+    tags: ["React 19", "Vite", "Tailwind v4", "Framer Motion", "Lenis", "Azure SWA"],
+    period: "Okt — Des 2026",
+    type: "Company Profile",
     featured: true,
+    image: "/images/projects/compro-cani.jpg",
     brushColor: "#292524",
+    link: "https://cani.cemaraintan.id/",
     github: "https://github.com/Greyari",
   },
   {
     id: "05",
-    title: "Abnormality Management App",
-    desc: "Sistem pelaporan abnormalitas lini produksi berbasis .NET dan SQL Server dengan multi-role workflow, approval bertingkat, dan dashboard real-time.",
+    title: "PT Sukses Shipyard Indonesia",
+    desc: "Transformasi company profile PDF menjadi website 20 halaman bilingual (EN/ID) dengan Astro 5, GSAP, Three.js, 28 unit test, dan pipeline CI/CD otomatis ke Azure Static Web Apps.",
     detailedDesc:
-      "Aplikasi industri manufaktur untuk memitigasi downtime pabrik dengan alur eskalasi insiden mulai dari operator lapangan, supervisor, hingga plant manager.",
+      "Pengembangan website korporasi multi-halaman (20 halaman) dalam 2 bahasa untuk perusahaan galangan kapal dan beton pracetak (precast & ready-mix). Menampilkan 35 portofolio proyek, fasilitas galangan, serta optimasi performa dan SEO per halaman.",
+    highlights: [
+      "20 halaman bilingual lengkap: produk precast, ready-mix, galangan kapal, fasilitas, dan 35 proyek",
+      "Pipeline CI/CD otomatis: astro check 0 error, 28 unit test Vitest, Playwright & Lighthouse CI",
+      "Interaksi visual sinematik dengan GSAP, Three.js, dan Lenis smooth scroll",
+    ],
     challenge:
-      "Integritas flow approval yang ketat, audit log setiap interaksi, dan performa query laporan agregasi pada database SQL Server yang padat transaksi.",
+      "Mengonversi materi company profile PDF yang padat menjadi pengalaman web interaktif 20 halaman yang tetap ringan dan SEO-friendly.",
     solution:
-      "Arsitektur .NET C# berorientasi domain, repository pattern, dan dashboard reporting interaktif.",
-    tags: [".NET", "C#", "SQL Server", "Enterprise"],
-    period: "2025",
-    type: "Freelance",
+      "Arsitektur static-first menggunakan Astro 5 + pnpm, pengujian otomatis Vitest & Playwright, serta auto-deploy ke Azure Static Web Apps.",
+    tags: ["Astro 5", "Tailwind CSS", "GSAP", "Three.js", "Vitest", "Azure SWA"],
+    period: "Okt — Des 2026",
+    type: "Company Profile",
     featured: true,
+    image: "/images/projects/compro-ssi.jpg",
     brushColor: "#f59e0b",
     github: "https://github.com/Greyari",
   },
   {
     id: "06",
-    title: "Smart Inventory with RFID",
-    desc: "Sistem inventaris web terhubung perangkat keras pembaca RFID untuk pelacakan item, alur peminjaman, dan manajemen data aset terintegrasi.",
+    title: "HSE Report / SRP Platform",
+    desc: "Platform pelaporan keselamatan kerja (anonim & terdaftar) dengan validasi bukti foto melalui metadata EXIF (GPS & waktu), watermark otomatis via queue, dan dashboard investigasi manajemen.",
     detailedDesc:
-      "Penggabungan sensor hardware RFID RC522 dengan backend web Laravel untuk pencatatan otomatis serah-terima alat inventaris tanpa input manual serial number.",
+      "Safety Reporting Platform (SRP) untuk membangun budaya keselamatan kerja di lingkungan industri. Memungkinkan pekerja melaporkan potensi bahaya secara anonim maupun terdaftar, dengan verifikasi keaslian foto berbasis EXIF GPS/timestamp dan alur triase investigasi oleh tim HSE.",
+    highlights: [
+      "Validasi bukti foto otomatis membaca metadata EXIF (koordinat GPS & waktu pengambilan) via exifr",
+      "Pemrosesan watermark otomatis secara asynchronous menggunakan Laravel Queue & Intervention Image",
+      "Dashboard analitik HSE berbasis Recharts, export DomPDF, serta desain logo SRP & favicon adaptif",
+    ],
     challenge:
-      "Komunikasi serial antara microcontroller RFID reader dan web server lokal dengan penanganan collision tag.",
+      "Memastikan bukti foto laporan lapangan otentik (lokasi & waktu valid) tanpa memperlambat proses submit laporan dari perangkat mobile.",
     solution:
-      "Serial port bridge listener yang mem-forward UID tag ke Laravel API endpoint secara real-time.",
-    tags: ["Laravel", "RFID", "MySQL", "IoT"],
-    period: "Aug — Dec 2024",
-    type: "Akademik",
+      "Ekstraksi EXIF di sisi klien & server, offloading watermarking ke background queue worker, dan penyimpanan gambar terpusat di Azure Blob.",
+    tags: ["Laravel 13", "React 19", "EXIF GPS", "Recharts", "Azure Blob", "DomPDF"],
+    period: "Sep — Nov 2026",
+    type: "Enterprise",
     featured: true,
+    image: "/images/projects/hse-report.jpg",
     brushColor: "#1c1917",
     github: "https://github.com/Greyari",
   },
   {
     id: "07",
-    title: "Customer Loyalty System",
-    desc: "Backend loyalty engine menggunakan Laravel dengan sistem tier-based ranking otomatis yang memproses riwayat transaksi untuk meningkatkan retensi pelanggan.",
-    tags: ["Laravel", "MySQL", "Queue Workers"],
-    period: "2025",
-    type: "Magang",
+    title: "Safety Training Portal",
+    desc: "Portal manajemen pelatihan & sertifikasi K3 berbasis standar internal Golden Template dengan verifikasi QR Code, proteksi Altcha, tabel responsif mobile-first, dan 0 kerentanan audit.",
+    detailedDesc:
+      "Aplikasi manajemen pelatihan keselamatan kerja (K3) yang diaudit dan distandardisasi mengikuti Golden Template internal. Dilengkapi sertifikat berbasis QR Code, proteksi anti-bot Altcha, dan desain ikon perisai K3 custom.",
+    highlights: [
+      "Audit arsitektur & UI menyeluruh sesuai standar internal Golden Template (React + Laravel)",
+      "Verifikasi sertifikasi via QR Code, proteksi Altcha, dan tampilan kartu responsif di mobile",
+      "Perbaikan skema migrate:refresh, dokumentasi lengkap, dan composer audit 0 kerentanan",
+    ],
+    tags: ["Laravel 13", "React 19", "Passport", "QR Code", "Altcha", "shadcn/ui"],
+    period: "Okt — Des 2026",
+    type: "Enterprise",
+    image: "/images/projects/safety-training.jpg",
     brushColor: "#d97706",
     github: "https://github.com/Greyari",
   },
   {
     id: "08",
-    title: "Parking Enhancement & Brevo",
-    desc: "Pengembangan lanjutan sistem parkir cerdas: notifikasi email via Brevo, deteksi polygon dari kamera, tunneling Raspberry Pi, deploy Railway.",
-    tags: ["Laravel", "YOLO", "Brevo", "Raspberry Pi", "Railway"],
-    period: "2025",
-    type: "Freelance",
+    title: "Personal Finance Tracker",
+    desc: "Aplikasi mobile Flutter + Firebase Firestore untuk pengelolaan keuangan bersama (pemasukan, pengeluaran, saving goal, investasi) dengan logika arus kas presisi dan 32/32 unit test lulus.",
+    detailedDesc:
+      "Aplikasi mobile pribadi yang dirancang untuk memudahkan pencatatan dan perencanaan keuangan berdua secara real-time. Memisahkan arus kas pemasukan, pengeluaran harian, target tabungan (saving goal), dan alokasi investasi dengan akurasi saldo tersisa yang transparan.",
+    highlights: [
+      "Sinkronisasi real-time lintas perangkat menggunakan Firebase Firestore",
+      "Rumus arus kas terstruktur: sisa saldo = pemasukan − belanja − tabungan − investasi",
+      "Kualitas kode ketat: flutter analyze 0 issue dan 32/32 automated test lulus",
+    ],
+    tags: ["Flutter", "Dart", "Firebase", "Firestore", "Unit Testing"],
+    period: "Nov — Des 2026",
+    type: "Personal",
+    image: "/images/projects/finance-tracker.jpg",
     brushColor: "#292524",
     github: "https://github.com/Greyari",
   },
   {
     id: "09",
-    title: "Room & Equipment Borrowing",
-    desc: "Sistem peminjaman ruangan dan barang untuk ormawa kampus berbasis web dengan alur reservasi lengkap dan pencegahan bentrok jadwal.",
-    tags: ["Laravel", "MySQL", "PDF Generator"],
-    period: "2025",
-    type: "Freelance",
+    title: "ChurchStage — Lyrics Presenter",
+    desc: "Software desktop presentasi panggung & lirik gereja berbasis C# .NET 8 WPF + LibVLCSharp + SQLite dengan video background dan luma-key otomatis, alternatif gratis untuk ProPresenter.",
+    detailedDesc:
+      "Aplikasi desktop native Windows yang dibangun khusus agar gereja dapat menyajikan lirik lagu dan visual panggung profesional tanpa biaya langganan software berbayar. Mendukung pemutaran motion background via LibVLCSharp, animasi transisi teks halus, serta pemrosesan luma-key otomatis untuk video lirik berlatar hitam.",
+    highlights: [
+      "Dibangun dengan C# .NET 8 WPF & arsitektur bersih MVVM (CommunityToolkit)",
+      "Pemutaran video background real-time dengan LibVLCSharp & database lokal SQLite",
+      "Fitur luma-key otomatis untuk overlay video lirik berlatar hitam ke layar proyektor",
+    ],
+    tags: ["C#", ".NET 8 WPF", "MVVM", "LibVLCSharp", "SQLite"],
+    period: "Okt — Des 2026",
+    type: "Personal",
+    image: "/images/projects/church-presenter.jpg",
     brushColor: "#f59e0b",
-    github: "https://github.com/Greyari",
+    github: "https://github.com/Greyari/church-presenter",
   },
   {
     id: "10",
-    title: "Smartphone E-Commerce System",
-    desc: "Platform penjualan smartphone berbasis web full-stack sebagai Team Lead. Menangani seluruh sisi admin, kontrol akses, pembayaran, dan shopping cart.",
-    tags: ["Laravel", "MySQL", "Bootstrap", "Figma"],
-    period: "Jan — Jun 2024",
-    type: "Akademik",
+    title: "Undangan Digital Pernikahan",
+    desc: "Web undangan pernikahan interaktif mobile-first dengan animasi Framer Motion, hitung mundur acara, peta lokasi, dan buku tamu RSVP. Di-deploy ke Vercel.",
+    detailedDesc:
+      "Proyek freelance undangan pernikahan digital yang memprioritaskan estetika editorial romantis dan kecepatan akses di perangkat mobile. Dibangun dengan kolaborasi multi-agent workflow untuk hasil yang cepat, rapi, dan responsif.",
+    highlights: [
+      "Desain editorial mobile-first dengan animasi transisi lembut Framer Motion",
+      "Fitur countdown timer, detail lokasi interaktif, galeri momen, dan RSVP ucapan",
+      "Deploy cepat dan ringan di edge network Vercel",
+    ],
+    tags: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Vercel"],
+    period: "Nov — Des 2026",
+    type: "Freelance",
+    image: "/images/projects/undangan-digital.jpg",
     brushColor: "#1c1917",
-    github: "https://github.com/Greyari",
+    github: "https://github.com/Greyari/e-undangan",
   },
   {
     id: "11",
-    title: "Hospital Internship & Attendance UI",
-    desc: "Desain wireframe dan UI/UX untuk sistem manajemen magang dan absensi di lingkungan rumah sakit menggunakan Figma.",
-    tags: ["Figma", "UI/UX", "Design System"],
-    period: "2025",
-    type: "Freelance",
+    title: "Parking Smart Batam",
+    desc: "Sistem pemantauan parkir dan lalu lintas real-time berbasis AI YOLOv8 dan IoT Raspberry Pi, dilengkapi deteksi polygon slot kamera, dashboard Laravel, dan notifikasi real-time.",
+    detailedDesc:
+      "Sistem cerdas end-to-end yang memadukan computer vision YOLOv8 pada hardware Raspberry Pi dengan web dashboard Laravel. Sistem membaca frame video dari kamera pengawas, mendeteksi polygon koordinat parkir, dan menyajikan status ketersediaan secara real-time.",
+    challenge:
+      "Deteksi akurat slot parkir di bawah berbagai kondisi pencahayaan dan optimasi framerate video feed pada perangkat edge computing.",
+    solution:
+      "Pipeline preprocessing frame gambar, model YOLO teroptimasi untuk CPU edge, tunneling aman via Railway, dan visualisasi slot real-time.",
+    tags: ["Laravel", "YOLOv8", "Python", "Raspberry Pi", "MySQL"],
+    period: "Feb — Jul 2025",
+    type: "Akademik",
+    image: "/images/projects/parking-smart.jpg",
     brushColor: "#d97706",
     github: "https://github.com/Greyari",
   },
   {
     id: "12",
-    title: "Computer Device Sales App",
-    desc: "Merancang arsitektur sistem dan memetakan proses bisnis via use case & flowchart. Mengembangkan autentikasi, detail produk, dan shopping cart.",
-    tags: ["PHP", "MySQL", "Bootstrap"],
-    period: "Aug — Dec 2023",
-    type: "Akademik",
+    title: "HR Information System",
+    desc: "Backend & mobile HRIS cross-platform (Laravel + Flutter) untuk manajemen karyawan, absensi lapangan, dan penggajian otomatis. Deploy di server internal Linux/Lubuntu.",
+    detailedDesc:
+      "Solusi HRIS enterprise yang menghubungkan aplikasi mobile Flutter untuk presensi pegawai dengan portal web admin Laravel untuk payroll dan rekapitulasi data pada server intranet Linux mandiri.",
+    challenge:
+      "Sinkronisasi data absensi karyawan lapangan secara real-time serta kalkulasi otomatis rumus payroll sesuai regulasi perusahaan.",
+    solution:
+      "RESTful API stateless dengan token authentication, background queuing untuk perhitungan gaji, serta script deployment otomatis di server Lubuntu.",
+    tags: ["Laravel", "Flutter", "MySQL", "Linux / Lubuntu", "REST API"],
+    period: "2025 — 2026",
+    type: "Enterprise",
+    image: "/images/projects/hris-system.jpg",
     brushColor: "#292524",
+    github: "https://github.com/Greyari",
+  },
+  {
+    id: "13",
+    title: "POS & PC Builder System",
+    desc: "Sistem POS dan inventory full-stack dengan simulasi rakit PC, algoritma validasi kompatibilitas komponen otomatis (soket & TDP), serta integrasi Midtrans payment gateway.",
+    detailedDesc:
+      "Platform e-commerce dan point of sale khusus retail komputer dengan fitur verifikasi soket CPU, motherboard, dan TDP daya secara real-time saat pengguna merakit PC custom, terintegrasi pembayaran digital Midtrans.",
+    tags: ["Laravel", "MySQL", "Midtrans", "Railway", "Cloudinary"],
+    period: "2025",
+    type: "Freelance",
+    image: "/images/projects/pos-pc-builder.jpg",
+    brushColor: "#f59e0b",
+    github: "https://github.com/Greyari",
+  },
+  {
+    id: "14",
+    title: "Smart Inventory with RFID",
+    desc: "Sistem inventaris web terhubung perangkat keras pembaca RFID RC522 untuk pelacakan item otomatis, alur peminjaman, dan manajemen data aset real-time.",
+    detailedDesc:
+      "Penggabungan sensor hardware RFID dengan backend web Laravel untuk pencatatan otomatis serah-terima alat inventaris tanpa input manual serial number melalui serial port bridge listener.",
+    tags: ["Laravel", "RFID", "MySQL", "IoT"],
+    period: "Aug — Dec 2024",
+    type: "Akademik",
+    image: "/images/projects/smart-rfid.jpg",
+    brushColor: "#1c1917",
     github: "https://github.com/Greyari",
   },
 ];
@@ -215,7 +328,7 @@ function ProjectCard({
       opacity: 1,
       strokeDashoffset: 0,
       strokeWidth: 860,
-      duration: 0.95, // Soft & smooth fill in (+0.2s per request)
+      duration: 0.95,
       ease: "power2.out",
     });
   };
@@ -230,7 +343,7 @@ function ProjectCard({
       strokeDashoffset: len,
       strokeWidth: 0,
       opacity: 0,
-      duration: 0.8, // Soft & smooth wipe out (+0.2s per request)
+      duration: 0.8,
       ease: "power2.inOut",
     });
   };
@@ -246,58 +359,47 @@ function ProjectCard({
     >
       {/* Tall Portrait Image Container (`.project-card-img-wrapper` in Two26) */}
       <div className="relative w-full aspect-[4/5] rounded-[30px] overflow-hidden border-2 border-stone-900 bg-stone-100 shadow-[6px_6px_0_0_#1c1917] transition-all duration-300">
-        {/* LAYER 1: Dual Photo Placeholder Canvas (2 Foto: Slot Desktop + Slot Mobile) */}
-        <div className="absolute inset-0 bg-stone-50 flex flex-col justify-between p-6">
+        {/* LAYER 1: Framed Generated Project UI Preview */}
+        <div className="absolute inset-0 bg-stone-50 flex flex-col justify-between p-5">
           {/* Subtle architectural blueprint grid */}
           <div className="absolute inset-0 bg-grid-subtle opacity-40 pointer-events-none" />
 
-          {/* Top Bar of Placeholder */}
-          <div className="relative z-10 flex items-center justify-between">
-            <span className="font-mono text-xs font-bold text-stone-700 bg-white px-3 py-1 rounded-full border border-stone-300 shadow-2xs">
+          {/* Top Bar */}
+          <div className="relative z-10 flex items-center justify-between gap-2">
+            <span className="font-mono text-[11px] font-bold text-stone-800 bg-white px-3 py-1 rounded-full border border-stone-300 shadow-2xs">
               PROJECT /{project.id}
             </span>
-            <span className="font-mono text-[11px] text-stone-500 font-semibold">
-              2 PHOTO SLOTS
+            <span className="font-mono text-[10px] uppercase tracking-wider font-bold text-amber-800 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200">
+              {project.type}
             </span>
           </div>
 
-          {/* Center Dual Photo Slots (Slot 1 Desktop + Slot 2 Mobile Overlapping) */}
-          <div className="relative z-10 my-auto w-full flex items-center justify-center py-2">
-            {/* Slot 1: Desktop Screen Frame */}
-            <div className="relative w-[78%] aspect-[16/10] rounded-xl border-2 border-dashed border-stone-400 bg-white shadow-md overflow-hidden flex flex-col group-hover:scale-[0.98] transition-transform duration-300">
-              {/* Browser bar */}
-              <div className="h-5 bg-stone-100 border-b border-stone-200 px-2 flex items-center gap-1 shrink-0">
-                <span className="w-1.5 h-1.5 rounded-full bg-stone-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-                <span className="w-1.5 h-1.5 rounded-full bg-stone-300" />
-                <span className="ml-auto font-mono text-[8px] text-stone-500 font-bold">
-                  Desktop Preview (1/2)
+          {/* Center UI Mockup Preview Window */}
+          <div className="relative z-10 my-auto w-full flex flex-col items-center justify-center py-2">
+            <div className="w-full rounded-2xl border-2 border-stone-900 bg-white shadow-[4px_4px_0_0_rgba(28,25,23,0.12)] overflow-hidden transition-transform duration-500 group-hover:scale-[1.02]">
+              {/* Minimal Browser Chrome Bar */}
+              <div className="h-6 bg-stone-100 border-b border-stone-200 px-3 flex items-center gap-1.5 shrink-0">
+                <span className="w-2 h-2 rounded-full bg-stone-300" />
+                <span className="w-2 h-2 rounded-full bg-amber-400" />
+                <span className="w-2 h-2 rounded-full bg-stone-300" />
+                <span className="ml-auto font-mono text-[9px] text-stone-500 font-semibold truncate max-w-[140px]">
+                  {project.period}
                 </span>
               </div>
-              <div className="flex-1 flex flex-col items-center justify-center p-2 text-center bg-stone-50/70">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="w-6 h-6 text-amber-600 mb-1">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-                <span className="font-mono text-[9px] uppercase tracking-wider text-stone-700 font-bold">
-                  Foto 1: Main System / UI
-                </span>
-              </div>
-            </div>
-
-            {/* Slot 2: Mobile / Detail Preview (Tilted & Overlapping in front) */}
-            <div className="absolute -bottom-2 right-1 sm:right-3 w-[36%] aspect-[9/16] rounded-xl border-2 border-dashed border-amber-600 bg-amber-50/95 shadow-xl overflow-hidden flex flex-col rotate-3 group-hover:rotate-0 transition-all duration-300">
-              <div className="h-4 bg-amber-200/80 border-b border-amber-300 flex items-center justify-center shrink-0">
-                <span className="w-6 h-1 rounded-full bg-stone-400" />
-              </div>
-              <div className="flex-1 flex flex-col items-center justify-center p-1.5 text-center">
-                <span className="font-mono text-[8px] uppercase tracking-wider text-amber-900 font-extrabold leading-tight">
-                  Foto 2: Mobile / Detail
-                </span>
+              {/* Generated UI Visual */}
+              <div className="relative w-full aspect-[16/10] bg-stone-100 overflow-hidden">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={project.image}
+                  alt={`${project.title} UI preview`}
+                  loading="lazy"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
             </div>
           </div>
 
-          {/* Bottom Tech Pills inside Placeholder */}
+          {/* Bottom Tech Pills */}
           <div className="relative z-10 flex flex-wrap gap-1.5">
             {project.tags.slice(0, 3).map((t) => (
               <span
@@ -307,6 +409,11 @@ function ProjectCard({
                 {t}
               </span>
             ))}
+            {project.tags.length > 3 && (
+              <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-stone-900 text-amber-400 font-bold">
+                +{project.tags.length - 3}
+              </span>
+            )}
           </div>
         </div>
 
@@ -379,7 +486,7 @@ function ProjectCard({
             <h3 className="font-display text-lg font-bold text-stone-900 truncate group-hover:text-amber-600 transition-colors">
               {project.title}
             </h3>
-            <p className="font-mono text-xs text-amber-600 font-medium">
+            <p className="font-mono text-xs text-amber-600 font-medium truncate">
               {project.type} • {project.tags.slice(0, 2).join(" & ")}
             </p>
           </div>
@@ -404,7 +511,7 @@ export default function Projects() {
   const [showAll, setShowAll] = useState<boolean>(false);
   const [selectedProject, setSelectedProject] = useState<ExtendedProjectData | null>(null);
 
-  const categories = ["Semua", "Magang", "Akademik", "Freelance"];
+  const categories = ["Semua", "Enterprise", "Company Profile", "Personal", "Freelance", "Akademik"];
   const filteredByCategory =
     filter === "Semua" ? projects : projects.filter((p) => p.type === filter);
   const visibleProjects =
@@ -452,14 +559,14 @@ export default function Projects() {
         </h2>
 
         {/* Filter Tabs */}
-        <div className="inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-full bg-stone-100 border border-stone-200/80">
+        <div className="inline-flex flex-wrap justify-center gap-1.5 sm:gap-2 p-1.5 rounded-full bg-stone-100 border border-stone-200/80">
           {categories.map((cat) => {
             const active = filter === cat;
             return (
               <button
                 key={cat}
                 onClick={() => setFilter(cat)}
-                className={`px-4 py-1.5 rounded-full text-xs font-mono uppercase tracking-wider transition-all duration-200 ${
+                className={`px-3.5 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-mono uppercase tracking-wider transition-all duration-200 cursor-pointer ${
                   active
                     ? "bg-stone-900 text-amber-400 font-bold shadow-xs"
                     : "text-stone-600 hover:text-stone-900"
@@ -493,7 +600,7 @@ export default function Projects() {
               The plot thickens
             </span>
             <span className="hidden sm:inline-block absolute top-[45%] -right-12 md:-right-20 rotate-6 px-3.5 py-1 rounded-full bg-stone-900 text-amber-400 font-mono text-xs font-bold shadow-md z-10">
-              12+ Systems Built
+              14+ Systems Built
             </span>
             <span className="hidden sm:inline-block absolute -bottom-4 left-[28%] -rotate-3 px-3.5 py-1 rounded-full bg-stone-900 text-white font-mono text-xs font-bold shadow-md z-10">
               Production ready
@@ -514,7 +621,7 @@ export default function Projects() {
             {filter === "Semua" && (
               <button
                 onClick={() => setShowAll((prev) => !prev)}
-                className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition-all shadow-md group"
+                className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition-all shadow-md group cursor-pointer"
               >
                 <span>
                   {showAll

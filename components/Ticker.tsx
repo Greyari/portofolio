@@ -10,11 +10,52 @@ interface StackItem {
 
 const stackItems: StackItem[] = [
   {
-    name: "Laravel",
+    name: "Laravel 13",
     color: "#FF2D20",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.9} className="w-5 h-5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 3L4 7.5v9L12 21l8-4.5v-9L12 3zm0 9l8-4.5M12 12v9m0-9L4 7.5" />
+      </svg>
+    ),
+  },
+  {
+    name: "React 19",
+    color: "#0EA5E9",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="w-5 h-5">
+        <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+        <ellipse cx="12" cy="12" rx="9" ry="3.8" />
+        <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)" />
+        <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)" />
+      </svg>
+    ),
+  },
+  {
+    name: "PostgreSQL",
+    color: "#336791",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.9} className="w-5 h-5">
+        <ellipse cx="12" cy="6" rx="8" ry="3" />
+        <path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6" />
+        <path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+      </svg>
+    ),
+  },
+  {
+    name: "Docker & Azure",
+    color: "#0078D4",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.9} className="w-5 h-5">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M17.5 19H7a4 4 0 01-.5-7.97A6 6 0 0118 10a4.5 4.5 0 01-.5 9z" />
+      </svg>
+    ),
+  },
+  {
+    name: "Astro 5",
+    color: "#FF5D01",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="w-5 h-5">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3l6 15-4-2-2 5-2-5-4 2 6-15z" />
       </svg>
     ),
   },

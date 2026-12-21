@@ -59,113 +59,91 @@ interface TechSpotlight {
 
 const techSpotlights: TechSpotlight[] = [
   {
-    name: "Laravel & PHP",
+    name: "Laravel 13 & PHP 8.3",
     domain: "Backend & API",
-    role: "Primary Backend Framework",
+    role: "Primary Enterprise Backend",
     level: "Core Specialist",
     percent: 96,
     usage:
-      "Arsitektur REST API, HRIS multi-platform, sistem POS rakit PC, loyalty engine, dan dashboard Smart Parking.",
-    tags: ["REST API", "Queue Workers", "Eloquent ORM", "Auth & RBAC"],
+      "5 sistem internal maritim (VMS Core, Crewing, HSE/SRP, Safety Training, Agency), Sanctum/Passport OAuth2, Spatie RBAC, queue workers, dan DomPDF/Excel.",
+    tags: ["Laravel 13", "Sanctum & Passport", "Spatie RBAC", "Queue & Export"],
     accent: "#FF2D20",
   },
   {
-    name: "Next.js & TypeScript",
+    name: "React 19, TypeScript & Next.js",
     domain: "Frontend & Mobile",
-    role: "Modern Web & Full-Stack",
-    level: "Production Ready",
-    percent: 90,
-    usage:
-      "Website corporate interaktif, integrasi streaming chatbot Groq AI, animasi GSAP, dan optimasi SEO/SSR.",
-    tags: ["App Router", "React", "Tailwind CSS", "GSAP"],
-    accent: "#171717",
-  },
-  {
-    name: "Flutter & Dart",
-    domain: "Frontend & Mobile",
-    role: "Cross-Platform Mobile",
-    level: "Production Ready",
-    percent: 86,
-    usage:
-      "Aplikasi mobile HRIS presensi karyawan & sinkronisasi data real-time dengan backend Laravel.",
-    tags: ["Android & iOS", "State Management", "REST Integration"],
-    accent: "#02569B",
-  },
-  {
-    name: ".NET & C#",
-    domain: "Backend & API",
-    role: "Enterprise Industrial Web",
-    level: "Advanced",
-    percent: 84,
-    usage:
-      "Sistem pelaporan abnormalitas lini produksi manufaktur dengan multi-role approval dan analitik SQL Server.",
-    tags: [".NET Core", "C#", "MVC Architecture", "Enterprise"],
-    accent: "#512BD4",
-  },
-  {
-    name: "YOLOv8 & Python",
-    domain: "AI & IoT Edge",
-    role: "Computer Vision & AI",
-    level: "Edge AI Specialist",
-    percent: 88,
-    usage:
-      "Deteksi ketersediaan slot parkir real-time dari kamera menggunakan polygon detection dan OpenCV.",
-    tags: ["YOLOv8", "OpenCV", "Python", "Groq AI"],
-    accent: "#f59e0b",
-  },
-  {
-    name: "Raspberry Pi, ESP32 & RFID",
-    domain: "AI & IoT Edge",
-    role: "Embedded & IoT Systems",
-    level: "Hardware Integration",
-    percent: 88,
-    usage:
-      "Edge computing untuk kamera parkir pintar, tunneling jaringan lapangan, dan pelacakan inventaris RFID.",
-    tags: ["Raspberry Pi", "RFID", "ESP32", "Arduino"],
-    accent: "#C51A4A",
-  },
-  {
-    name: "MySQL & SQL Server",
-    domain: "Database & DevOps",
-    role: "Relational Database Design",
+    role: "Modern Web & Enterprise UI",
     level: "Core Specialist",
     percent: 94,
     usage:
-      "Perancangan skema 3NF, indexing query transaksi tinggi, locking reservasi, dan integrasi Firebase/SQLite.",
-    tags: ["MySQL", "SQL Server", "Firebase", "SQLite"],
+      "Aplikasi enterprise React 19 + Vite + Tailwind v4 + shadcn/Radix, TanStack Query, Zustand, i18next (1.935+ key), serta website company profile Astro 5 & Next.js.",
+    tags: ["React 19", "TypeScript", "Next.js & Astro 5", "Tailwind v4 & shadcn"],
+    accent: "#171717",
+  },
+  {
+    name: "Flutter & C# .NET 8 WPF",
+    domain: "Frontend & Mobile",
+    role: "Mobile & Native Desktop",
+    level: "Production Ready",
+    percent: 88,
+    usage:
+      "Aplikasi mobile Flutter + Firebase Firestore (Personal Finance Tracker, HRIS) serta software presentasi panggung gereja ChurchStage berbasis .NET 8 WPF + LibVLCSharp.",
+    tags: ["Flutter & Dart", "Firebase Firestore", "C# .NET 8 WPF", "MVVM"],
+    accent: "#02569B",
+  },
+  {
+    name: "PostgreSQL & SQL Server",
+    domain: "Database & DevOps",
+    role: "Large-Scale Data & Migration",
+    level: "Core Specialist",
+    percent: 94,
+    usage:
+      "Migrasi 1,5 juta+ baris data legacy (SQL Server → PostgreSQL), optimasi query N+1, indexing transaksi tinggi, MySQL, serta SQLite in-memory testing.",
+    tags: ["PostgreSQL", "SQL Server", "Data Migration 1.5M+", "SQLite & MySQL"],
     accent: "#00758F",
   },
   {
-    name: "Linux, Railway & Cloud",
+    name: "Docker, Azure & GitHub Actions",
     domain: "Database & DevOps",
-    role: "Deployment & Server Ops",
+    role: "Cloud, Container & CI/CD",
     level: "Production Ops",
-    percent: 89,
+    percent: 90,
     usage:
-      "Administrasi server internal Linux/Lubuntu, cloud deployment di Railway & Vercel, CDN Cloudflare, serta Cloudinary.",
-    tags: ["Linux / Lubuntu", "Railway", "Cloudflare", "Vercel"],
+      "Pipeline CI/CD GitHub Actions (self-hosted runner on-prem per yard & cloud), container Docker, Azure Static Web Apps, App Service, Blob Storage, dan Vercel.",
+    tags: ["Docker", "Azure Cloud", "GitHub Actions", "On-Prem & Vercel"],
     accent: "#d97706",
+  },
+  {
+    name: "YOLOv8, IoT Edge & QA Testing",
+    domain: "AI & IoT Edge",
+    role: "Edge AI, Hardware & Quality",
+    level: "Advanced",
+    percent: 88,
+    usage:
+      "Computer vision YOLOv8 + Raspberry Pi & RFID, pengujian otomatis PHPUnit (166+ tests), Vitest, Playwright, Lighthouse CI, serta AI-assisted engineering.",
+    tags: ["YOLOv8 & IoT", "PHPUnit & Vitest", "Playwright", "AI Agents"],
+    accent: "#f59e0b",
   },
 ];
 
 const ecosystemTools = [
-  { name: "Git & GitHub", cat: "Version Control" },
-  { name: "Midtrans Gateway", cat: "Payment API" },
-  { name: "Brevo Email API", cat: "Notification" },
-  { name: "Cloudinary", cat: "Media CDN" },
-  { name: "Postman", cat: "API Testing" },
-  { name: "Figma", cat: "UI/UX Design" },
-  { name: "Alpine.js", cat: "Reactive UI" },
-  { name: "Laravel Blade", cat: "Templating" },
-  { name: "Bootstrap", cat: "CSS Framework" },
-  { name: "VS Code", cat: "IDE" },
+  { name: "TanStack Query", cat: "Data Fetching" },
+  { name: "Zustand", cat: "State Management" },
+  { name: "React Hook Form & Zod", cat: "Validation" },
+  { name: "i18next (EN/ID)", cat: "Localization" },
+  { name: "GSAP & Framer Motion", cat: "Motion & 3D" },
+  { name: "Three.js & Lenis", cat: "Interactive Web" },
+  { name: "React Flow & Recharts", cat: "Data Viz" },
+  { name: "Azure Blob Storage", cat: "Cloud Storage" },
+  { name: "Playwright & Vitest", cat: "QA Automation" },
+  { name: "Go Fiber & Rust Axum", cat: "Exploration" },
 ];
 
 const stats = [
-  { value: 3, suffix: "+", label: "Tahun Pengalaman", sub: "Full-Stack & IoT" },
-  { value: 12, suffix: "+", label: "Project Selesai", sub: "Produksi & Akademik" },
+  { value: 14, suffix: "+", label: "Project Selesai", sub: "Enterprise, Tbk & Personal" },
+  { value: 5, suffix: "+", label: "Sistem Enterprise", sub: "Industri Maritim & Galangan" },
   { value: 990, suffix: "+", label: "GitHub Commits", sub: "12 Bulan Terakhir" },
-  { value: 1, suffix: "x", label: "Magang Industri", sub: "PT Kreatif System Indonesia" },
+  { value: 200, suffix: "+", label: "Automated Tests", sub: "PHPUnit, Flutter & Vitest" },
 ];
 
 export default function Skills() {

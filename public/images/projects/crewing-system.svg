@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf9"/>
+      <stop offset="100%" stop-color="#f5f5f4"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1c1917" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- Dark Stone Sidebar -->
+  <rect x="0" y="0" width="290" height="1000" fill="#1c1917"/>
+  <!-- Brand Logo -->
+  <rect x="28" y="34" width="44" height="44" rx="12" fill="url(#amberGrad)"/>
+  <path d="M50 44 L50 68 M41 52 L59 52 M40 62 C40 68 60 68 60 62" stroke="#1c1917" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <text x="86" y="53" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#ffffff">CREWING</text>
+  <text x="86" y="72" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#a8a29e" letter-spacing="1.5">MARITIME SYSTEM</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="20" y="122" width="250" height="46" rx="12" fill="#f59e0b" fill-opacity="0.16"/>
+  <rect x="20" y="122" width="4" height="46" rx="2" fill="#f59e0b"/>
+  <text x="48" y="151" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#fbbf24">Fleet &amp; Crew Roster</text>
+
+  <text x="48" y="205" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#a8a29e">Vessel Assignments</text>
+  <text x="48" y="255" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#a8a29e">Attendance &amp; Shifts</text>
+  <text x="48" y="305" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#a8a29e">Payroll &amp; Allowances</text>
+  <text x="48" y="355" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#a8a29e">Certificates &amp; STCW</text>
+  <text x="48" y="405" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#a8a29e">RBAC &amp; Audit Logs</text>
+
+  <!-- Sidebar Status Box -->
+  <rect x="24" y="855" width="242" height="110" rx="16" fill="#292524" stroke="#44403c" stroke-width="1"/>
+  <circle cx="46" cy="884" r="5" fill="#10b981"/>
+  <text x="60" y="889" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#e7e5e4">RBAC: ADMIN / FINANCE</text>
+  <text x="42" y="916" font-family="system-ui, sans-serif" font-size="12" fill="#a8a29e">PII Masking Active</text>
+  <text x="42" y="938" font-family="ui-monospace, monospace" font-size="11" fill="#fbbf24">NIK • NPWP • BPJS Protected</text>
+
+  <!-- Top Bar -->
+  <rect x="290" y="0" width="1310" height="84" fill="#ffffff" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="334" y="42" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#1c1917">Crew Management &amp; Payroll</text>
+  <text x="334" y="64" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">Laravel 13 • Passport OAuth2 • Azure Blob Storage • 166 Tests Passing</text>
+
+  <!-- Export CSV & Filter Buttons -->
+  <rect x="1195" y="22" width="160" height="40" rx="10" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.5"/>
+  <text x="1222" y="47" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#44403c">Filter: All Vessels</text>
+
+  <rect x="1372" y="22" width="186" height="40" rx="10" fill="#1c1917"/>
+  <text x="1406" y="47" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fbbf24">↓ Export CSV Roster</text>
+
+  <!-- KPI Row (4 Cards) -->
+  <g filter="url(#cardShadow)">
+    <rect x="334" y="114" width="290" height="128" rx="18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="358" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">ACTIVE CREW ON BOARD</text>
+    <text x="358" y="196" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#1c1917">348</text>
+    <rect x="456" y="172" width="84" height="24" rx="12" fill="#dcfce7"/>
+    <text x="470" y="188" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#15803d">+14 Sign-On</text>
+    <text x="358" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#78716c">Across 24 active tug &amp; barge units</text>
+
+    <rect x="646" y="114" width="290" height="128" rx="18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="670" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">STANDBY POOL</text>
+    <text x="670" y="196" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#1c1917">64</text>
+    <rect x="742" y="172" width="96" height="24" rx="12" fill="#fef3c7"/>
+    <text x="756" y="188" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#b45309">STCW Ready</text>
+    <text x="670" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#78716c">Verified documents on Azure Blob</text>
+
+    <rect x="958" y="114" width="290" height="128" rx="18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="982" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#78716c">MONTHLY PAYROLL</text>
+    <text x="982" y="196" font-family="system-ui, sans-serif" font-size="36" font-weight="800" fill="#1c1917">Rp 1.84B</text>
+    <text x="982" y="224" font-family="system-ui, sans-serif" font-size="12" fill="#15803d" font-weight="600">✓ 98.4% Approved by Finance</text>
+
+    <rect x="1270" y="114" width="288" height="128" rx="18" fill="#1c1917"/>
+    <text x="1294" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#fbbf24">FLEET UTILIZATION</text>
+    <text x="1294" y="196" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#ffffff">94.2%</text>
+    <rect x="1294" y="212" width="236" height="8" rx="4" fill="#44403c"/>
+    <rect x="1294" y="212" width="218" height="8" rx="4" fill="#f59e0b"/>
+  </g>
+
+  <!-- Main Table Card: Crew Assignment Roster -->
+  <g filter="url(#cardShadow)">
+    <rect x="334" y="270" width="844" height="692" rx="20" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="362" y="314" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#1c1917">Vessel Crew Assignment Roster</text>
+    <text x="362" y="336" font-family="system-ui, sans-serif" font-size="13" fill="#78716c">Real-time assignment status, masked PII compliance, and safe vessel deactivation guard</text>
+
+    <!-- Table Header -->
+    <rect x="356" y="358" width="800" height="42" rx="10" fill="#f5f5f4"/>
+    <text x="374" y="384" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">CREW MEMBER</text>
+    <text x="580" y="384" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">RANK / ROLE</text>
+    <text x="742" y="384" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">VESSEL</text>
+    <text x="914" y="384" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">NIK (MASKED)</text>
+    <text x="1050" y="384" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">STATUS</text>
+
+    <!-- Row 1 -->
+    <line x1="356" y1="472" x2="1156" y2="472" stroke="#f5f5f4" stroke-width="1.5"/>
+    <circle cx="388" cy="436" r="18" fill="#fef3c7"/>
+    <text x="379" y="441" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#b45309">AH</text>
+    <text x="418" y="432" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Capt. Ahmad Hidayat</text>
+    <text x="418" y="451" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">ID: CRW-0841</text>
+    <text x="580" y="440" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Master / Captain</text>
+    <text x="742" y="440" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">TB. Nusantara 08</text>
+    <text x="914" y="440" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">2171••••••0042</text>
+    <rect x="1048" y="422" width="90" height="28" rx="14" fill="#dcfce7"/>
+    <text x="1064" y="440" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#15803d">ON BOARD</text>
+
+    <!-- Row 2 -->
+    <line x1="356" y1="546" x2="1156" y2="546" stroke="#f5f5f4" stroke-width="1.5"/>
+    <circle cx="388" cy="510" r="18" fill="#e7e5e4"/>
+    <text x="379" y="515" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#1c1917">BS</text>
+    <text x="418" y="506" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Budi Santoso</text>
+    <text x="418" y="525" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">ID: CRW-0912</text>
+    <text x="580" y="514" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Chief Engineer</text>
+    <text x="742" y="514" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">TB. Nusantara 08</text>
+    <text x="914" y="514" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">2171••••••0118</text>
+    <rect x="1048" y="496" width="90" height="28" rx="14" fill="#dcfce7"/>
+    <text x="1064" y="514" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#15803d">ON BOARD</text>
+
+    <!-- Row 3 -->
+    <line x1="356" y1="620" x2="1156" y2="620" stroke="#f5f5f4" stroke-width="1.5"/>
+    <circle cx="388" cy="584" r="18" fill="#fef3c7"/>
+    <text x="379" y="589" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#b45309">DP</text>
+    <text x="418" y="580" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Dimas Pratama</text>
+    <text x="418" y="599" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">ID: CRW-1024</text>
+    <text x="580" y="588" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Chief Officer</text>
+    <text x="742" y="588" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">BG. Capitol 300</text>
+    <text x="914" y="588" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">2171••••••0389</text>
+    <rect x="1048" y="570" width="90" height="28" rx="14" fill="#fef3c7"/>
+    <text x="1066" y="588" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#b45309">STANDBY</text>
+
+    <!-- Row 4 -->
+    <line x1="356" y1="694" x2="1156" y2="694" stroke="#f5f5f4" stroke-width="1.5"/>
+    <circle cx="388" cy="658" r="18" fill="#e7e5e4"/>
+    <text x="379" y="663" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#1c1917">RF</text>
+    <text x="418" y="654" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Rizky Febrian</text>
+    <text x="418" y="673" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">ID: CRW-1107</text>
+    <text x="580" y="662" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">2nd Engineer</text>
+    <text x="742" y="662" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">TB. Samudra 12</text>
+    <text x="914" y="662" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">2171••••••0512</text>
+    <rect x="1048" y="644" width="90" height="28" rx="14" fill="#dcfce7"/>
+    <text x="1064" y="662" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#15803d">ON BOARD</text>
+
+    <!-- Row 5 -->
+    <line x1="356" y1="768" x2="1156" y2="768" stroke="#f5f5f4" stroke-width="1.5"/>
+    <circle cx="388" cy="732" r="18" fill="#fee2e2"/>
+    <text x="379" y="737" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#b91c1c">HW</text>
+    <text x="418" y="728" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Hendra Wijaya</text>
+    <text x="418" y="747" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">ID: CRW-0620</text>
+    <text x="580" y="736" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Bosun / Deck</text>
+    <text x="742" y="736" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">TB. Intan Jaya</text>
+    <text x="914" y="736" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">2171••••••0774</text>
+    <rect x="1048" y="718" width="90" height="28" rx="14" fill="#f5f5f4"/>
+    <text x="1064" y="736" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#57534e">SIGN-OFF</text>
+
+    <!-- Row 6 -->
+    <circle cx="388" cy="806" r="18" fill="#fef3c7"/>
+    <text x="379" y="811" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#b45309">SY</text>
+    <text x="418" y="802" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">Surya Darma</text>
+    <text x="418" y="821" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">ID: CRW-1185</text>
+    <text x="580" y="810" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Oiler / Engine</text>
+    <text x="742" y="810" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1c1917">BG. Capitol 300</text>
+    <text x="914" y="810" font-family="ui-monospace, monospace" font-size="12" fill="#78716c">2171••••••0931</text>
+    <rect x="1048" y="792" width="90" height="28" rx="14" fill="#dcfce7"/>
+    <text x="1064" y="810" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#15803d">ON BOARD</text>
+
+    <!-- Bottom pagination bar -->
+    <rect x="356" y="892" width="800" height="48" rx="12" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+    <text x="376" y="921" font-family="ui-monospace, monospace" font-size="12" fill="#57534e">Showing 1–6 of 412 crew members • i18next EN/ID</text>
+    <rect x="1040" y="902" width="98" height="28" rx="8" fill="#1c1917"/>
+    <text x="1062" y="920" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fbbf24">Next →</text>
+  </g>
+
+  <!-- Right Side Panel: Payroll & Vessel Status -->
+  <g filter="url(#cardShadow)">
+    <rect x="1202" y="270" width="356" height="330" rx="20" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="1228" y="312" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#1c1917">Payroll Breakdown</text>
+    <text x="1228" y="334" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">DEC 2026 CYCLE • APPROVED</text>
+
+    <!-- Bar 1 -->
+    <text x="1228" y="380" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Base Salary</text>
+    <text x="1460" y="380" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#1c1917">Rp 1.24B</text>
+    <rect x="1228" y="392" width="304" height="10" rx="5" fill="#f5f5f4"/>
+    <rect x="1228" y="392" width="230" height="10" rx="5" fill="#1c1917"/>
+
+    <!-- Bar 2 -->
+    <text x="1228" y="440" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">Sea Allowance &amp; Overtime</text>
+    <text x="1460" y="440" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#1c1917">Rp 420M</text>
+    <rect x="1228" y="452" width="304" height="10" rx="5" fill="#f5f5f4"/>
+    <rect x="1228" y="452" width="142" height="10" rx="5" fill="#f59e0b"/>
+
+    <!-- Bar 3 -->
+    <text x="1228" y="500" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#44403c">BPJS &amp; Tax Deductions</text>
+    <text x="1460" y="500" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#1c1917">Rp 180M</text>
+    <rect x="1228" y="512" width="304" height="10" rx="5" fill="#f5f5f4"/>
+    <rect x="1228" y="512" width="84" height="10" rx="5" fill="#78716c"/>
+
+    <rect x="1228" y="544" width="304" height="36" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+    <text x="1264" y="567" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#92400e">✓ 166/166 CI Tests Passed</text>
+
+    <!-- Bottom Right Card: Fleet Guard -->
+    <rect x="1202" y="624" width="356" height="338" rx="20" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+    <text x="1228" y="666" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#1c1917">Active Fleet Status</text>
+    <text x="1228" y="688" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">SAFE VESSEL GUARD ENABLED</text>
+
+    <rect x="1228" y="712" width="304" height="64" rx="14" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+    <text x="1246" y="738" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">TB. Nusantara 08</text>
+    <text x="1246" y="758" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">14 Crew Active • Protected</text>
+    <circle cx="1508" cy="744" r="6" fill="#10b981"/>
+
+    <rect x="1228" y="790" width="304" height="64" rx="14" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+    <text x="1246" y="816" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">BG. Capitol 300</text>
+    <text x="1246" y="836" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">10 Crew Active • Protected</text>
+    <circle cx="1508" cy="822" r="6" fill="#10b981"/>
+
+    <rect x="1228" y="868" width="304" height="64" rx="14" fill="#fafaf9" stroke="#e7e5e4" stroke-width="1"/>
+    <text x="1246" y="894" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1c1917">TB. Samudra 12</text>
+    <text x="1246" y="914" font-family="ui-monospace, monospace" font-size="11" fill="#78716c">12 Crew Active • Protected</text>
+    <circle cx="1508" cy="900" r="6" fill="#f59e0b"/>
+  </g>
+</svg>

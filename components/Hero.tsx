@@ -101,28 +101,29 @@ export default function Hero() {
           <div className="flex items-center gap-3 mb-6 opacity-0">
             <span className="h-0.5 w-10 bg-amber-400 rounded-full" />
             <p className="font-mono text-xs sm:text-sm tracking-widest uppercase text-stone-700 font-semibold">
-              Full-Stack Developer &amp; AI / IoT Engineer
+              Full-Stack Developer &amp; System Architect
             </p>
           </div>
 
           {/* Narrative Statement */}
           <p className="text-stone-600 text-base sm:text-lg md:text-xl leading-relaxed max-w-xl mb-7 opacity-0">
-            Full-stack Developer &amp; backend specialist yang membangun sistem
-            digital dari nol — mulai dari arsitektur server tangguh, integrasi
-            AI &amp; IoT, hingga antarmuka modern yang terasa <em>smooth</em>{" "}
-            dan presisi.
+            Full-stack Developer yang merancang sistem enterprise dari nol —
+            mulai dari arsitektur backend tangguh &amp; migrasi jutaan data,
+            pipeline Docker/Azure, hingga antarmuka modern yang terasa{" "}
+            <em>smooth</em> dan presisi.
           </p>
 
           {/* Key Tech Badges */}
           <div className="flex flex-wrap gap-2 mb-9 opacity-0">
             {[
-              "Laravel",
+              "Laravel 13",
+              "React 19",
+              "TypeScript",
               "Next.js",
+              "PostgreSQL",
+              "Docker & Azure",
               "Flutter",
-              ".NET",
-              "MySQL",
-              "YOLO AI",
-              "Raspberry Pi",
+              ".NET 8",
             ].map((tech) => (
               <span
                 key={tech}
