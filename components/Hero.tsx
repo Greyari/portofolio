@@ -156,6 +156,27 @@ export default function Hero() {
               </svg>
             </a>
 
+            <a
+              href="/cv/Grey-Ari-Daniel-Simatupang-CV.pdf"
+              download="Grey-Ari-Daniel-Simatupang-CV.pdf"
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border-2 border-stone-900 bg-amber-400/90 text-stone-950 text-sm font-semibold hover:bg-stone-900 hover:text-amber-400 transition-all duration-300 shadow-xs"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={2.2}
+                className="w-4 h-4"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"
+                />
+              </svg>
+              <span>Download CV</span>
+            </a>
+
             <button
               onClick={copyEmail}
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border border-stone-200 bg-white/95 text-stone-700 text-sm font-medium hover:border-amber-400 hover:text-amber-700 transition-all duration-300 shadow-xs cursor-pointer"

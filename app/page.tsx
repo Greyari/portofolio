@@ -4,6 +4,8 @@ import Hero from "@/components/Hero";
 import Ticker from "@/components/Ticker";
 import AboutScroll from "@/components/AboutScroll";
 import ProfileShowcase from "@/components/ProfileShowcase";
+import ByTheNumbers from "@/components/ByTheNumbers";
+import ExperienceSection from "@/components/ExperienceSection";
 import Projects from "@/components/Projects";
 import Services from "@/components/Services";
 import Skills from "@/components/Skills";
@@ -20,6 +22,8 @@ export default function Home() {
       <Ticker />
       <AboutScroll />
       <ProfileShowcase />
+      <ByTheNumbers />
+      <ExperienceSection />
       <Projects />
       <Services />
       <Skills />

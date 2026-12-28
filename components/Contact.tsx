@@ -398,6 +398,9 @@ export default function Contact() {
                       <JitterLink href="#about" label="About Me" />
                     </li>
                     <li>
+                      <JitterLink href="#experience" label="Experience" />
+                    </li>
+                    <li>
                       <JitterLink href="#projects" label="Selected Works" />
                     </li>
                     <li>

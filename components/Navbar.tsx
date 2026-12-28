@@ -6,11 +6,11 @@ import gsap from "gsap";
 const navLinks = [
   { label: "Home", href: "#overview" },
   { label: "About", href: "#about" },
-  { label: "Selected Works", href: "#projects" },
+  { label: "Experience", href: "#experience" },
+  { label: "Works", href: "#projects" },
   { label: "My Thing", href: "#services" },
   { label: "Skills", href: "#skills" },
   { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
 ];
 
 const roles = [
@@ -304,7 +304,30 @@ export default function Navbar() {
           </div>
 
           {/* Desktop CTA & Mobile Toggle */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2">
+            <a
+              href="/cv/Grey-Ari-Daniel-Simatupang-CV.pdf"
+              download="Grey-Ari-Daniel-Simatupang-CV.pdf"
+              className="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full
+                border border-stone-300 bg-white/90 text-stone-800 text-xs font-mono font-bold tracking-wide
+                hover:border-stone-900 hover:bg-amber-50 transition-all duration-200 shadow-2xs"
+            >
+              <span>CV</span>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={2.2}
+                className="w-3.5 h-3.5"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"
+                />
+              </svg>
+            </a>
+
             <a
               href="#contact"
               onClick={(e) => {
@@ -384,7 +407,14 @@ export default function Navbar() {
                 </a>
               );
             })}
-            <div className="pt-3 border-t border-stone-100">
+            <div className="pt-3 border-t border-stone-100 flex flex-col gap-2">
+              <a
+                href="/cv/Grey-Ari-Daniel-Simatupang-CV.pdf"
+                download="Grey-Ari-Daniel-Simatupang-CV.pdf"
+                className="block w-full text-center py-2.5 rounded-full border border-stone-300 bg-stone-50 text-stone-900 text-xs font-mono font-bold tracking-wide hover:border-stone-900 transition-colors"
+              >
+                Download CV (PDF) ↓
+              </a>
               <a
                 href="#contact"
                 onClick={(e) => {

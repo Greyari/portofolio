@@ -181,7 +181,15 @@ export default function ProfileShowcase() {
                 &ldquo;Clean architecture, measurable impact, zero shortcuts.&rdquo;
               </p>
 
-              <div className="flex items-center gap-3 shrink-0">
+              <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                <a
+                  href="/cv/Grey-Ari-Daniel-Simatupang-CV.pdf"
+                  download="Grey-Ari-Daniel-Simatupang-CV.pdf"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-amber-400 text-stone-950 border-2 border-stone-900 text-xs font-mono font-bold uppercase tracking-wider hover:bg-stone-900 hover:text-amber-400 transition-colors shadow-2xs"
+                >
+                  <span>Download CV</span>
+                  <span>↓</span>
+                </a>
                 <a
                   href="#contact"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-stone-900 text-white text-xs font-mono font-bold uppercase tracking-wider hover:bg-amber-500 hover:text-stone-950 transition-colors shadow-xs"
