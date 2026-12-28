@@ -580,7 +580,6 @@ export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLDivElement>(null);
   const [filter, setFilter] = useState<string>("All");
-  const [showAll, setShowAll] = useState<boolean>(false);
   const [selectedProject, setSelectedProject] = useState<ExtendedProjectData | null>(null);
 
   const categories = [
@@ -612,10 +611,8 @@ export default function Projects() {
     },
   ];
 
-  const filteredByCategory =
-    filter === "All" ? projects : projects.filter((p) => p.type === filter);
   const visibleProjects =
-    showAll || filter !== "All" ? filteredByCategory : filteredByCategory.slice(0, 6);
+    filter === "All" ? projects : projects.filter((p) => p.type === filter);
 
   // Refresh GSAP ScrollTrigger & Lenis whenever project grid height changes
   useEffect(() => {
@@ -625,7 +622,7 @@ export default function Projects() {
       lenis?.resize?.();
     }, 80);
     return () => clearTimeout(timer);
-  }, [showAll, filter]);
+  }, [filter]);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -676,12 +673,7 @@ export default function Projects() {
               <button
                 type="button"
                 key={cat.id}
-                onClick={() => {
-                  setFilter(cat.id);
-                  if (cat.id === "All") {
-                    setShowAll(true);
-                  }
-                }}
+                onClick={() => setFilter(cat.id)}
                 className={`inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-mono uppercase tracking-wider transition-all duration-200 cursor-pointer ${
                   active
                     ? "bg-stone-900 text-amber-400 font-bold shadow-xs"
@@ -732,39 +724,22 @@ export default function Projects() {
               We could keep going,
               <br />
               <span className="text-stone-900">
-                {showAll
-                  ? "and more are on my GitHub."
-                  : `there are ${projects.length} projects in total.`}
+                and more are on my GitHub.
               </span>
             </h3>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
-            {filter === "All" && (
-              <button
-                type="button"
-                onClick={() => setShowAll((prev) => !prev)}
-                className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition-all shadow-md group cursor-pointer"
-              >
-                <span>
-                  {showAll
-                    ? "Show Featured Only (6)"
-                    : `View All Projects (${projects.length})`}
-                </span>
-                <span className="w-8 h-8 rounded-full bg-amber-500 text-stone-950 flex items-center justify-center group-hover:rotate-45 transition-transform">
-                  ↗
-                </span>
-              </button>
-            )}
-
             <a
               href="https://github.com/Greyari"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-stone-300 bg-white text-stone-800 text-sm font-medium hover:border-amber-400 hover:text-amber-600 transition-all"
+              className="inline-flex items-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 transition-all shadow-md group"
             >
               <span>GitHub Archive (@Greyari)</span>
-              <span>↗</span>
+              <span className="w-8 h-8 rounded-full bg-amber-500 text-stone-950 flex items-center justify-center group-hover:rotate-45 transition-transform">
+                ↗
+              </span>
             </a>
           </div>
         </div>

@@ -134,7 +134,7 @@ export default function ProfileShowcase() {
             <p className="text-stone-600 text-base sm:text-lg leading-relaxed mb-4">
               Hi, I&apos;m <strong className="text-stone-900">Grey Ari Daniel Simatupang</strong> — a Full-Stack Software Engineer and Informatics Engineering graduate from{" "}
               <strong className="text-stone-900">Politeknik Negeri Batam (GPA 3.81 / 4.00)</strong>. I currently work as a{" "}
-              <strong className="text-stone-900">Full-Stack Developer &amp; IT Operations at PT ASL Shipyard Indonesia</strong>, following my software engineering internship at{" "}
+              <strong className="text-stone-900">IT Executive (Full-Stack Developer) at PT ASL Shipyard Indonesia</strong>, following my software engineering internship at{" "}
               <strong className="text-stone-900">PT Kreatif Sistem Indonesia</strong>.
             </p>
 

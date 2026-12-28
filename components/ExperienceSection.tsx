@@ -22,7 +22,7 @@ const experiences: ExperienceItem[] = [
   {
     company: "PT ASL Shipyard Indonesia",
     subtitle: "ASL Marine Batam",
-    role: "Full-Stack Developer & IT Operations",
+    role: "IT Executive (Full-Stack Developer)",
     period: "Jun 2026 — Present",
     location: "Batam, Indonesia",
     current: true,
@@ -30,7 +30,8 @@ const experiences: ExperienceItem[] = [
       "Architecting, migrating, and deploying production enterprise systems for maritime and shipyard operations alongside CI/CD infrastructure and on-site IT operations.",
     highlights: [
       "Engineered VMS Core (Live in Production) and led a 1.5M+ row legacy database migration from SQL Server to PostgreSQL with 1,935 EN/ID i18n keys.",
-      "Built and refined Crewing System (RBAC, payroll, PII masking, 166 passing tests), HSE Report / SRP (EXIF GPS & watermark queues), Ship Agency Tariff Engine, and Safety Training standardized on an internal Golden Template.",
+      "Built and refined Crewing System (RBAC, payroll, PII masking, 166 passing tests), SRP & Safety Training (EXIF GPS & watermark queues, QR verification), and Ship Agency Tariff Engine (Gross Tonnage rules, N+1 elimination).",
+      "Built additional internal systems including inventory, asset barcode tracking, yard project monitoring, and a reusable Laravel + React starter template.",
       "Shipped two bilingual maritime corporate websites: PT Capitol Nusantara Indonesia Tbk (cani.cemaraintan.id) and PT Sukses Shipyard Indonesia (20-page Astro 5 site, 28 unit tests).",
       "Configured GitHub Actions CI/CD pipelines for multi-yard on-premises Windows/Apache servers, Docker containers, and Microsoft Azure, plus on-site CCTV/LAN/AV IT support.",
     ],
@@ -64,9 +65,9 @@ const experiences: ExperienceItem[] = [
 
 const certifications = [
   {
-    title: "CertNexus Fullstack Developer Associate (CFDA)",
-    issuer: "Multimatics",
-    date: "Aug 2026",
+    title: "Fullstack Developer Associate (CertNexus / Logical Operations)",
+    issuer: "CertNexus / Logical Operations",
+    date: "Jul 2026",
     badge: "Professional Certification",
     featured: true,
   },
@@ -79,7 +80,7 @@ const certifications = [
   {
     title: "ID Festival (Domain ID Fest)",
     issuer: "Tech Seminar Participant",
-    date: "2024",
+    date: "Nov 2024",
     badge: "Web & Domain Ecosystem",
   },
 ];
@@ -254,11 +255,18 @@ export default function ExperienceSection() {
                 Politeknik Negeri Batam
               </h3>
               <p className="font-mono text-xs text-stone-400 mb-4">
-                Batam State Polytechnic • Aug 2023 — Dec 2026
+                Batam State Polytechnic • Aug 2023 — Aug 2026
               </p>
 
-              <p className="text-stone-200 text-sm sm:text-base font-medium leading-relaxed mb-5">
+              <p className="text-stone-200 text-sm sm:text-base font-medium leading-relaxed mb-3">
                 Associate Degree (D3) in Informatics Engineering
+              </p>
+              <p className="text-stone-400 text-xs leading-relaxed mb-5">
+                <strong className="text-amber-400 font-mono uppercase text-[10px] tracking-wider">
+                  Final Project:
+                </strong>{" "}
+                Design and Development of an Employee Information System
+                (Recruitment and Transfer) for an IT Service Company.
               </p>
             </div>
 
